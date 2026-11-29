@@ -1,6 +1,87 @@
 {
-  "lastUpdate": "2026-11-29T01:30:46.196Z",
-  "enhancedWithGroq": false,
-  "error": "HTTP 403",
-  "articles": []
+  "lastUpdate": "2026-11-29T09:53:56.286Z",
+  "enhancedWithGroq": true,
+  "groqApiKeyExists": true,
+  "articles": [
+    {
+      "title": "Nowe przepisy dotyczące przejazdów kolejowych. Były policjant: to jest przerażające",
+      "link": "https://tvn24.pl/polska/nadkomisarz-zbigniew-korytnicki-o-nowych-przepisach-drogowych-dotyczacych-przejazdow-kolejowych-st9363118?source=rss",
+      "pubDate": "Sun, 29 Nov 2026 09:42:07 GMT",
+      "description": "Jesteśmy jeszcze w okresie, w którym przypominamy i przestrzegamy, że nowe przepisy dotyczące przejazdów kolejowych obowiązują, a część kierowców je łamie - zauważył w TVN24 nadkomisarz Zbigniew Korytnicki. Mówił też, jak zachować się, gdy dojdzie już do niebezpiecznej sytuacji na przejeździe.",
+      "originalTitle": "Nowe przepisy dotyczące przejazdów kolejowych. Były policjant: to jest przerażające",
+      "originalDescription": "Jesteśmy jeszcze w okresie, w którym przypominamy i przestrzegamy, że nowe przepisy dotyczące przejazdów kolejowych obowiązują, a część kierowców je łamie - zauważył w TVN24 nadkomisarz Zbigniew Korytnicki. Mówił też, jak zachować się, gdy dojdzie już do niebezpiecznej sytuacji na przejeździe."
+    },
+    {
+      "title": "Media: Iran miał wykorzystać Starlinki do ataków na USA. Musk był wściekły",
+      "link": "https://tvn24.pl/biznes/ze-swiata/media-iran-mial-wykorzystac-starlinki-do-atakow-na-usa-elon-musk-byl-wsciekly-st9363223?source=rss",
+      "pubDate": "Sun, 29 Nov 2026 09:25:26 GMT",
+      "description": "Iran miał wykorzystywać w marcu system Starlink do wspierania ataków na siły USA - podał w sobotę dziennik \"Washington Post\" powołując się na ustalenia zespołu Elona Muska. Również Pentagon użył wersji usługi, za którą nie płacił. Według dziennika Musk był wściekły, gdy się o tym dowiedział.",
+      "originalTitle": "Media: Iran miał wykorzystać Starlinki do ataków na USA. Musk był wściekły",
+      "originalDescription": "Iran miał wykorzystywać w marcu system Starlink do wspierania ataków na siły USA - podał w sobotę dziennik \"Washington Post\" powołując się na ustalenia zespołu Elona Muska. Również Pentagon użył wersji usługi, za którą nie płacił. Według dziennika Musk był wściekły, gdy się o tym dowiedział."
+    },
+    {
+      "title": "\"To nie jest nagroda za wojnę\". Kowal o wejściu Ukrainy do Unii Europejskiej",
+      "link": "https://tvn24.pl/swiat/pawel-kowal-na-forum-via-carpatia-we-lwowie-o-wejsciu-ukrainy-do-unii-europejskiej-st9363041?source=rss",
+      "pubDate": "Sun, 29 Nov 2026 09:19:26 GMT",
+      "description": "Dla polskiego bezpieczeństwa rozszerzenie Unii jest superważne - powiedział we Lwowie Paweł Kowal, przewodniczący sejmowej komisji spraw zagranicznych i pełnomocnik rządu ds. odbudowy Ukrainy. Podkreślił, że rozmowy w sprawie wejścia tego kraju do Unii Europejskiej \"muszą się toczyć bardzo dokładnie\".",
+      "originalTitle": "\"To nie jest nagroda za wojnę\". Kowal o wejściu Ukrainy do Unii Europejskiej",
+      "originalDescription": "Dla polskiego bezpieczeństwa rozszerzenie Unii jest superważne - powiedział we Lwowie Paweł Kowal, przewodniczący sejmowej komisji spraw zagranicznych i pełnomocnik rządu ds. odbudowy Ukrainy. Podkreślił, że rozmowy w sprawie wejścia tego kraju do Unii Europejskiej \"muszą się toczyć bardzo dokładnie\"."
+    },
+    {
+      "title": "Trwa nabór do Nagrody Polskiej Rady Biznesu",
+      "link": "https://tvn24.pl/biznes/z-kraju/nagroda-polskiej-rady-biznesu-do-15-stycznia-2027-roku-trwa-nabor-st9363127?source=rss",
+      "pubDate": "Sun, 29 Nov 2026 09:04:06 GMT",
+      "description": "Kandydaci do Nagrody Polskiej Rady Biznesu są z roku na rok coraz ciekawsi. Może wynika to z tego, że polska gospodarka coraz bardziej się rozwija - powiedział Krzysztof Kulig, przewodniczący Kapituły Nagrody PRB w programie \"Dzień na świecie\" w TVN24 BiS. Do 15 stycznia trwa nabór do nagród, znanych również jako \"Biznesowe Oscary\".",
+      "originalTitle": "Trwa nabór do Nagrody Polskiej Rady Biznesu",
+      "originalDescription": "Kandydaci do Nagrody Polskiej Rady Biznesu są z roku na rok coraz ciekawsi. Może wynika to z tego, że polska gospodarka coraz bardziej się rozwija - powiedział Krzysztof Kulig, przewodniczący Kapituły Nagrody PRB w programie \"Dzień na świecie\" w TVN24 BiS. Do 15 stycznia trwa nabór do nagród, znanych również jako \"Biznesowe Oscary\"."
+    },
+    {
+      "title": "Zwężą jezdnię, zlikwidują przejście dla pieszych. Prace na Żelaznej",
+      "link": "https://tvn24.pl/tvnwarszawa/wola/warszawa-zweza-zelazna-zlikwiduja-przejscie-dla-pieszych-mapa-st9362768?source=rss",
+      "pubDate": "Sun, 29 Nov 2026 09:02:38 GMT",
+      "description": "Przebudowa skrzyżowania Żelaznej z Twardą i Złotą wkracza w kolejny etap. Żelazna zostanie zwężona. Wcześniej został zamknięty fragment Twardej.",
+      "originalTitle": "Zwężą jezdnię, zlikwidują przejście dla pieszych. Prace na Żelaznej",
+      "originalDescription": "Przebudowa skrzyżowania Żelaznej z Twardą i Złotą wkracza w kolejny etap. Żelazna zostanie zwężona. Wcześniej został zamknięty fragment Twardej."
+    },
+    {
+      "title": "\"Miałam 33 lata i byłam na 43 pogrzebach\". Tilda Swinton o traumie swojego pokolenia",
+      "link": "https://tvn24.pl/kultura-i-styl/tilda-swinton-w-warszawie-poruszajacy-apel-gwiazdy-kina-st9362916?source=rss",
+      "pubDate": "Sun, 29 Nov 2026 08:59:08 GMT",
+      "description": "Tilda Swinton po raz pierwszy przyjechała do Warszawy. Podczas spotkań z dziennikarzami i publicznością aktorka wróciła do jednego z najbardziej bolesnych doświadczeń swojego pokolenia - epidemii AIDS. - Niewybaczalne jest dla mnie to, że ta strata miałaby zostać zapomniana - przyznała, odpowiadając na pytanie tvn24.pl.",
+      "originalTitle": "\"Miałam 33 lata i byłam na 43 pogrzebach\". Tilda Swinton o traumie swojego pokolenia",
+      "originalDescription": "Tilda Swinton po raz pierwszy przyjechała do Warszawy. Podczas spotkań z dziennikarzami i publicznością aktorka wróciła do jednego z najbardziej bolesnych doświadczeń swojego pokolenia - epidemii AIDS. - Niewybaczalne jest dla mnie to, że ta strata miałaby zostać zapomniana - przyznała, odpowiadając na pytanie tvn24.pl."
+    },
+    {
+      "title": "W Zakopanem -15,7 stopni, w górach poniżej -20. Koniec listopada przyniósł srogi mróz",
+      "link": "https://tvn24.pl/tvnmeteo/polska/w-zakopanem-15-7-stopni-w-gorach-ponizej-20-koniec-listopada-przyniosl-srogi-mroz-st9363109?source=rss",
+      "pubDate": "Sun, 29 Nov 2026 08:54:29 GMT",
+      "description": "Za nami mroźna noc i poranek - w całym kraju temperatura spadła poniżej zera. W najzimniejszych punktach Polski było nawet poniżej -20 stopni. Jak opowiadał prezenter tvnmeteo.pl Tomasz Wasilewski, mroźnie jest nie tylko w Polsce - nocami mróz trzyma w uścisku większość Europy.",
+      "originalTitle": "W Zakopanem -15,7 stopni, w górach poniżej -20. Koniec listopada przyniósł srogi mróz",
+      "originalDescription": "Za nami mroźna noc i poranek - w całym kraju temperatura spadła poniżej zera. W najzimniejszych punktach Polski było nawet poniżej -20 stopni. Jak opowiadał prezenter tvnmeteo.pl Tomasz Wasilewski, mroźnie jest nie tylko w Polsce - nocami mróz trzyma w uścisku większość Europy."
+    },
+    {
+      "title": "\"To nie sceny filmowe z nowego 'Mad Maxa'\". A co?",
+      "link": "https://konkret24.tvn24.pl/swiat/to-nie-sceny-filmowe-z-nowego-mad-maxa-a-co-st9360508?source=rss",
+      "pubDate": "Sun, 29 Nov 2026 08:52:40 GMT",
+      "description": "\"Setki samochodów Huti kierujące się na pozycje wojsk Arabii Saudyjskiej\", \"ogromny konwój Huti\" - piszą internauci o krążącym w sieci nagraniu. Przejazd dziesiątek, może nawet setek pojazdów z bojownikami po pustyni ma być następstwem niedawnych ataków rakietowych na rafinerie w Arabii Saudyjskiej. Czy jednak rzeczywiście widzimy ofensywę Huti? Wyjaśniamy.",
+      "originalTitle": "\"To nie sceny filmowe z nowego 'Mad Maxa'\". A co?",
+      "originalDescription": "\"Setki samochodów Huti kierujące się na pozycje wojsk Arabii Saudyjskiej\", \"ogromny konwój Huti\" - piszą internauci o krążącym w sieci nagraniu. Przejazd dziesiątek, może nawet setek pojazdów z bojownikami po pustyni ma być następstwem niedawnych ataków rakietowych na rafinerie w Arabii Saudyjskiej. Czy jednak rzeczywiście widzimy ofensywę Huti? Wyjaśniamy."
+    },
+    {
+      "title": "Dym i ogień wychodził przez okna. Kilka osób trafiło do szpitala",
+      "link": "https://tvn24.pl/tvnwarszawa/bielany/warszawa-pozar-w-bloku-na-bielanach-kilka-osob-trafilo-do-szpitala-st9363177?source=rss",
+      "pubDate": "Sun, 29 Nov 2026 08:51:48 GMT",
+      "description": "Pożar w mieszkaniu na warszawskich Bielanach. Strażacy ewakuowali z budynku 27 osób, jedną po drabinie. Sześć osób z objawami podtrucia dymem trafiło do szpitala.",
+      "originalTitle": "Dym i ogień wychodził przez okna. Kilka osób trafiło do szpitala",
+      "originalDescription": "Pożar w mieszkaniu na warszawskich Bielanach. Strażacy ewakuowali z budynku 27 osób, jedną po drabinie. Sześć osób z objawami podtrucia dymem trafiło do szpitala."
+    },
+    {
+      "title": "Gospodarka kwitnie, gniew narasta. \"Twój wysiłek i tak się nie opłaca\"",
+      "link": "https://tvn24.pl/swiat/hiszpania-gospodarka-kwitnie-gniew-narasta-twoj-wysilek-i-tak-sie-nie-oplaca-st9361385?source=rss",
+      "pubDate": "Sun, 29 Nov 2026 08:40:35 GMT",
+      "description": "Dlaczego jest tak źle, skoro jest tak dobrze? Z tym pytaniem w niedzielę idą do urn Hiszpanie. Gospodarka kwitnie, ale młode pokolenie traci wiarę w to, że ciężką pracą można zapewnić sobie dobre życie. Jedni zwracają się ku skrajnej prawicy, inni wychodzą na ulice. To hiszpańskie wybory, ale nie tylko hiszpański gniew.",
+      "originalTitle": "Gospodarka kwitnie, gniew narasta. \"Twój wysiłek i tak się nie opłaca\"",
+      "originalDescription": "Dlaczego jest tak źle, skoro jest tak dobrze? Z tym pytaniem w niedzielę idą do urn Hiszpanie. Gospodarka kwitnie, ale młode pokolenie traci wiarę w to, że ciężką pracą można zapewnić sobie dobre życie. Jedni zwracają się ku skrajnej prawicy, inni wychodzą na ulice. To hiszpańskie wybory, ale nie tylko hiszpański gniew."
+    }
+  ]
 }
