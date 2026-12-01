@@ -1,8 +1,26 @@
 {
-  "lastUpdate": "2026-11-30T23:31:25.722Z",
+  "lastUpdate": "2026-12-01T14:33:27.834Z",
   "enhancedWithGroq": false,
   "source": "DziennikNaukowy.pl",
   "articles": [
+    {
+      "title": "Ciecz mniejsza od atomu? Fizycy szukają granic kolektywnego zachowania cząstek",
+      "link": "https://www.dzienniknaukowy.pl/ciecz-mniejsza-od-atomu-fizycy-szukaja-granic-kolektywnego-zachowania-czastek",
+      "pubDate": "Tue, 01 Dec 2026 11:24:56 +0000",
+      "description": "Materia powstająca po zderzeniu dwóch jąder tlenu lub neonu może zachowywać się jak ciecz, choć zajmuje obszar znacznie mniejszy od atomu. Wyniki eksperymentu ALICE, współtworzonego przez polskich naukowców, przybliżają odpowiedź na pytanie, jak mała może być taka kropla."
+    },
+    {
+      "title": "Krew, światło i kwestia czasu. ICTER bada krążenie",
+      "link": "https://www.dzienniknaukowy.pl/krew-swiatlo-i-kwestia-czasu-icter-bada-krazenie",
+      "pubDate": "Tue, 01 Dec 2026 11:12:16 +0000",
+      "description": "Jak wydajnie zbierać światło wracające z tkanek i jednocześnie rozpoznać, co mówi ono o głębszym krążeniu? Klasyczna interferometryczna spektroskopia bliskiej podczerwieni pozwala rozdzielać sygnał według czasu wędrówki światła, ale zbiera niewiele fotonów. Układy z kamerą rejestrują ich znacznie więcej, lecz przy szybkich zmianach zachodzących w żywej tkance nie zapewniają takiego rozróżnienia. Badacze związani z ICTER połączyli oba podejścia w układzie hybrydowym. Pokazali, kiedy odpowiednio analizowany sygnał z kamery może odtworzyć odpowiedź przepływu obserwowaną dla późnych fotonów w iNIRS, bardziej czułych na głębsze tkanki."
+    },
+    {
+      "title": "Czym jest kannabidiol?",
+      "link": "https://www.dzienniknaukowy.pl/czym-jest-kannabidiol",
+      "pubDate": "Tue, 01 Dec 2026 09:27:00 +0000",
+      "description": "Dwie butelki olejku mogą zawierać tyle samo CBD, a mimo to różnić się jego stężeniem. Znaczenie ma także skład konkretnego produktu. Zrozumienie, czym jest kannabidiol i jak czytać etykietę, ułatwia porównanie dostępnych opcji."
+    },
     {
       "title": "Szczepienia przed sezonem infekcyjnym – o co zapytać lekarza lub farmaceutę?",
       "link": "https://www.dzienniknaukowy.pl/szczepienia-przed-sezonem-infekcyjnym-o-co-zapytac-lekarza-lub-farmaceute",
@@ -44,24 +62,6 @@
       "link": "https://www.dzienniknaukowy.pl/polscy-fizycy-stworzyli-czujnik-ktory-pamieta-swiatlo",
       "pubDate": "Tue, 24 Nov 2026 13:04:11 +0000",
       "description": "Reakcja czujnika światła na błysk może zależeć od wcześniejszego oświetlenia. Zespół z PWr i Instytutu Fizyki PAN wykorzystał ten efekt do naśladowania krótkotrwałej pamięci połączeń między neuronami. To krok w stronę kamer, które część informacji przetwarzałyby już podczas ich odbioru."
-    },
-    {
-      "title": "Substancje psychoaktywne we włosach i paznokciach dzieci składanych w ofierze przez Inków",
-      "link": "https://www.dzienniknaukowy.pl/substancje-psychoaktywne-we-wlosach-i-paznokciach-dzieci-skladanych-w-ofierze-przez-inkow",
-      "pubDate": "Tue, 24 Nov 2026 12:54:38 +0000",
-      "description": "Pozostałości koki, alkoholu i innych substancji psychoaktywnych odkryto we włosach i paznokciach ośmiorga dzieci złożonych w ofierze przez Inków. Substancje te mogły służyć łagodzeniu trudów podróży na duże wysokości lub mieć znaczenie rytualne – wskazuje dr Dagmara Socha z UW."
-    },
-    {
-      "title": "Pamięć robocza dziecka &#8211; dlaczego jest tak ważna? Jak ją rozwijać?",
-      "link": "https://www.dzienniknaukowy.pl/pamiec-robocza-dziecka-dlaczego-jest-tak-wazna-jak-ja-rozwijac",
-      "pubDate": "Tue, 24 Nov 2026 10:06:00 +0000",
-      "description": "Dziecko słyszy trzy polecenia, lecz po chwili pamięta tylko pierwsze? Podczas czytania traci wątek, a przy rozwiązywaniu zadania zapomina, co miało zrobić dalej? Jedną z przyczyn może być przeciążenie pamięci roboczej. Ta ważna funkcja poznawcza pomaga na co dzień uczyć się, planować i działać krok po kroku. Wyjaśniamy, czym jest pamięć robocza dziecka, dlaczego ma znaczenie oraz jak wspierać ją poprzez zabawę i proste nawyki."
-    },
-    {
-      "title": "Rośliny nie nadążają za ociepleniem",
-      "link": "https://www.dzienniknaukowy.pl/rosliny-nie-nadazaja-za-ociepleniem",
-      "pubDate": "Mon, 23 Nov 2026 13:53:17 +0000",
-      "description": "Ocieplenie klimatu sprawia, że na górskich szczytach ubywa roślin przystosowanych do chłodu. W rezultacie skład tamtejszej roślinności przesuwa się w kierunku gatunków preferujących cieplejsze warunki nawet pięciokrotnie szybciej niż w lasach i na łąkach. Wykazał to międzynarodowy zespół, który przeanalizował wieloletnie obserwacje z ponad sześciu tysięcy miejsc w Europie. Współautorem publikacji w „Nature” jest dr Marek Malicki z Ogrodu Botanicznego Roślin Leczniczych Katedry Biologii i Biotechnologii Farmaceutycznej Uniwersytetu Medycznego we Wrocławiu"
     }
   ]
 }
