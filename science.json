@@ -1,8 +1,26 @@
 {
-  "lastUpdate": "2026-12-01T14:33:27.834Z",
+  "lastUpdate": "2026-12-02T12:52:34.862Z",
   "enhancedWithGroq": false,
   "source": "DziennikNaukowy.pl",
   "articles": [
+    {
+      "title": "Naukowiec pracuje nad pozyskiwaniem cennego surowca ze szkodników drzew",
+      "link": "https://www.dzienniknaukowy.pl/naukowiec-pracuje-nad-pozyskiwaniem-cennego-surowca-ze-szkodnikow-drzew",
+      "pubDate": "Wed, 02 Dec 2026 11:29:57 +0000",
+      "description": "Szkodniki drzew wyłapywane w lasach mogą być źródłem chityny, która po przetworzeniu może być stosowana w medycynie, przemyśle spożywczym albo rolnictwie. Nad wykorzystaniem korników i innych owadów leśnych na masową skalę pracuje Eugeniusz Świstuń, doktorant z Akademii Górniczo-Hutniczej."
+    },
+    {
+      "title": "Jak z kwarków powstają cząstki?",
+      "link": "https://www.dzienniknaukowy.pl/jak-z-kwarkow-powstaja-czastki",
+      "pubDate": "Wed, 02 Dec 2026 11:19:15 +0000",
+      "description": "Choć kwarki należą do podstawowych składników materii, nigdy nie udało się zaobserwować żadnego z nich w pojedynkę. Zawsze pozostają związane w większe cząstki. Fizycy z międzynarodowego eksperymentu ALICE w CERN, wśród nich naukowcy z Polski, zbadali, jak przebiega proces, w którym kwarki i gluony tworzą cząstki możliwe do zarejestrowania w detektorach."
+    },
+    {
+      "title": "Porady dotyczące używania elektrycznego laktatora w miejscach publicznych",
+      "link": "https://www.dzienniknaukowy.pl/porady-dotyczace-uzywania-elektrycznego-laktatora-w-miejscach-publicznych",
+      "pubDate": "Wed, 02 Dec 2026 10:04:00 +0000",
+      "description": "Korzystanie z elektrycznego laktatora w miejscach publicznych może być wyzwaniem bez odpowiedniego przygotowania i właściwego wyposażenia. Niezależnie od tego, czy odciąga się pokarm w pracy, w centrach handlowych czy w podróży, znalezienie komfortowej przestrzeni oraz odpowiednie przechowywanie mleka są kluczowe dla sprawnego przebiegu całegof procesu. Przenośne laktatory, dyskretna odzież i dobrze zorganizowane akcesoria mogą ułatwić sesje odciągania, jednocześnie zapewniając higienę i wygodę. Zrozumienie, jak przygotować sprzęt, wybrać odpowiednie miejsce do odciągania oraz bezpiecznie obchodzić się z odciągniętym mlekiem, pomaga matkom utrzymać karmienie piersią z większą pewnością siebie i wygodą, gdy są poza domem."
+    },
     {
       "title": "Ciecz mniejsza od atomu? Fizycy szukają granic kolektywnego zachowania cząstek",
       "link": "https://www.dzienniknaukowy.pl/ciecz-mniejsza-od-atomu-fizycy-szukaja-granic-kolektywnego-zachowania-czastek",
@@ -44,24 +62,6 @@
       "link": "https://www.dzienniknaukowy.pl/plyn-o-strukturze-krysztalu-ze-swiatla-uzyskano-faze-nadstala-w-temperaturze-pokojowej",
       "pubDate": "Wed, 25 Nov 2026 12:54:06 +0000",
       "description": "Nową fazę materii kwantowej, łączącą cechy płynu pozbawionego lepkości i uporządkowanej struktury krystalicznej, uzyskali w temperaturze pokojowej fizycy z Warszawy. Do utworzenia tzw. fazy nadstałej wykorzystali światło uwięzione w mikrownęce optycznej. Wyniki badań opublikowano w czasopiśmie „Science Advances”."
-    },
-    {
-      "title": "Naukowiec CBK PAN: Mars nie jest geologicznie martwy, tylko uśpiony",
-      "link": "https://www.dzienniknaukowy.pl/naukowiec-cbk-pan-mars-nie-jest-geologicznie-martwy-tylko-uspiony",
-      "pubDate": "Wed, 25 Nov 2026 12:44:08 +0000",
-      "description": "Sonda ExoMars wykryła, że nad szczelinami na zboczach marsjańskiego wulkanu jest obecny chlorowodór. Jak wyjaśnił prof. Daniel Mege z Centrum Badań Kosmicznych (CBK) PAN, jest to wskazówka, że gaz ten może pochodzić z działalności wulkanicznej, bo Mars nie jest geologicznie martwy, tylko uśpiony."
-    },
-    {
-      "title": "Jak zachować mocne zęby na długie lata?",
-      "link": "https://www.dzienniknaukowy.pl/jak-zachowac-mocne-zeby-na-dlugie-lata",
-      "pubDate": "Wed, 25 Nov 2026 10:55:00 +0000",
-      "description": "Zdrowe zęby to efekt nie tylko uwarunkowań genetycznych, ale też codziennej troski. Szkliwo, choć jest najtwardszą tkanką ludzkiego organizmu, ulega stopniowej demineralizacji. Proces ten może nasilać wiele czynników, zwiększając ryzyko próchnicy. Jak zadbać o jamę ustną, żeby jak najdłużej cieszyć się mocnymi zębami?"
-    },
-    {
-      "title": "Polscy fizycy stworzyli czujnik, który pamięta światło",
-      "link": "https://www.dzienniknaukowy.pl/polscy-fizycy-stworzyli-czujnik-ktory-pamieta-swiatlo",
-      "pubDate": "Tue, 24 Nov 2026 13:04:11 +0000",
-      "description": "Reakcja czujnika światła na błysk może zależeć od wcześniejszego oświetlenia. Zespół z PWr i Instytutu Fizyki PAN wykorzystał ten efekt do naśladowania krótkotrwałej pamięci połączeń między neuronami. To krok w stronę kamer, które część informacji przetwarzałyby już podczas ich odbioru."
     }
   ]
 }
