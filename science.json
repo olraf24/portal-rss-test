@@ -1,8 +1,38 @@
 {
-  "lastUpdate": "2026-12-04T08:51:53.470Z",
+  "lastUpdate": "2026-12-04T17:43:51.319Z",
   "enhancedWithGroq": false,
   "source": "DziennikNaukowy.pl",
   "articles": [
+    {
+      "title": "Od serwera do klastra: infrastruktura IT do badań i analizy danych",
+      "link": "https://www.dzienniknaukowy.pl/od-serwera-do-klastra-infrastruktura-it-do-badan-i-analizy-danych",
+      "pubDate": "Fri, 04 Dec 2026 14:27:58 +0000",
+      "description": "Dowiedz się, jak zbudować infrastrukturę IT do badań naukowych i analizy danych. Porównujemy serwery i klastry obliczeniowe oraz omawiamy ich wydajność, skalowalność i zastosowania."
+    },
+    {
+      "title": "Skalowanie rozwoju klinicznego na rynkach Europy Wschodniej",
+      "link": "https://www.dzienniknaukowy.pl/skalowanie-rozwoju-klinicznego-na-rynkach-europy-wschodniej",
+      "pubDate": "Fri, 04 Dec 2026 14:04:40 +0000",
+      "description": "Rozszerzenie programu rozwoju klinicznego na wiele krajów wiąże się z wyzwaniami operacyjnymi wykraczającymi poza wnioski regulacyjne i wybór ośrodka. Sponsorzy muszą określić sposób dystrybucji zasobów, utrzymać spójne procedury badawcze, koordynować działania zewnętrznych dostawców i dostosować struktury projektów do różnych środowisk opieki zdrowotnej."
+    },
+    {
+      "title": "Obraz, który wybacza nieostrość. ICTER zmierzył granice widzenia dwufotonowego",
+      "link": "https://www.dzienniknaukowy.pl/obraz-ktory-wybacza-nieostrosc-icter-zmierzyl-granice-widzenia-dwufotonowego",
+      "pubDate": "Fri, 04 Dec 2026 13:40:03 +0000",
+      "description": "Podczerwień jest dla nas niewidzialna. A jednak w odpowiednich warunkach podczerwone światło może być widoczne dla oka i w dodatku zachować się inaczej, niż podpowiada intuicja. Naukowcy z ICTER sprawdzili, co dzieje się z takim obrazem, gdy ostrość przestaje być idealna."
+    },
+    {
+      "title": "Międzynarodowy zespół badawczy eksperymentu STAR: proton to więcej niż trzy kwarki",
+      "link": "https://www.dzienniknaukowy.pl/miedzynarodowy-zespol-badawczy-eksperymentu-star-proton-to-wiecej-niz-trzy-kwarki",
+      "pubDate": "Fri, 04 Dec 2026 13:28:06 +0000",
+      "description": "Każdy proton i neutron ma liczbę barionową równą 1. Dotąd zakładano, że przenoszą ją trzy tworzące cząstkę kwarki. Pomiary eksperymentu STAR wskazują, że może być związana również ze szczególnym połączeniem gluonów – cząstek spajających wnętrze protonu."
+    },
+    {
+      "title": "Kursy językowe dla firm. Jak zorganizować naukę kilku języków w jednym programie?",
+      "link": "https://www.dzienniknaukowy.pl/kursy-jezykowe-dla-firm-jak-zorganizowac-nauke-kilku-jezykow-w-jednym-programie",
+      "pubDate": "Fri, 04 Dec 2026 13:04:15 +0000",
+      "description": "W wielu trójmiejskich firmach sam angielski nie wystarcza. Dział sprzedaży rozmawia z klientami z Niemiec, zespół projektowy pracuje z centralą w innym kraju, a w biurze są pracownicy z zagranicy, którzy chcą swobodniej mówić po polsku. Kiedy każdy dział szuka kursu na własną rękę, HR szybko traci kontrolę nad budżetem i wynikami. Poniżej pokazujemy, jak połączyć naukę kilku języków w jeden uporządkowany program."
+    },
     {
       "title": "Fotowoltaika z obierków po warzywach i owocach",
       "link": "https://www.dzienniknaukowy.pl/fotowoltaika-z-obierkow-po-warzywach-i-owocach",
@@ -32,36 +62,6 @@
       "link": "https://www.dzienniknaukowy.pl/porady-dotyczace-uzywania-elektrycznego-laktatora-w-miejscach-publicznych",
       "pubDate": "Wed, 02 Dec 2026 10:04:00 +0000",
       "description": "Korzystanie z elektrycznego laktatora w miejscach publicznych może być wyzwaniem bez odpowiedniego przygotowania i właściwego wyposażenia. Niezależnie od tego, czy odciąga się pokarm w pracy, w centrach handlowych czy w podróży, znalezienie komfortowej przestrzeni oraz odpowiednie przechowywanie mleka są kluczowe dla sprawnego przebiegu całegof procesu. Przenośne laktatory, dyskretna odzież i dobrze zorganizowane akcesoria mogą ułatwić sesje odciągania, jednocześnie zapewniając higienę i wygodę. Zrozumienie, jak przygotować sprzęt, wybrać odpowiednie miejsce do odciągania oraz bezpiecznie obchodzić się z odciągniętym mlekiem, pomaga matkom utrzymać karmienie piersią z większą pewnością siebie i wygodą, gdy są poza domem."
-    },
-    {
-      "title": "Ciecz mniejsza od atomu? Fizycy szukają granic kolektywnego zachowania cząstek",
-      "link": "https://www.dzienniknaukowy.pl/ciecz-mniejsza-od-atomu-fizycy-szukaja-granic-kolektywnego-zachowania-czastek",
-      "pubDate": "Tue, 01 Dec 2026 11:24:56 +0000",
-      "description": "Materia powstająca po zderzeniu dwóch jąder tlenu lub neonu może zachowywać się jak ciecz, choć zajmuje obszar znacznie mniejszy od atomu. Wyniki eksperymentu ALICE, współtworzonego przez polskich naukowców, przybliżają odpowiedź na pytanie, jak mała może być taka kropla."
-    },
-    {
-      "title": "Krew, światło i kwestia czasu. ICTER bada krążenie",
-      "link": "https://www.dzienniknaukowy.pl/krew-swiatlo-i-kwestia-czasu-icter-bada-krazenie",
-      "pubDate": "Tue, 01 Dec 2026 11:12:16 +0000",
-      "description": "Jak wydajnie zbierać światło wracające z tkanek i jednocześnie rozpoznać, co mówi ono o głębszym krążeniu? Klasyczna interferometryczna spektroskopia bliskiej podczerwieni pozwala rozdzielać sygnał według czasu wędrówki światła, ale zbiera niewiele fotonów. Układy z kamerą rejestrują ich znacznie więcej, lecz przy szybkich zmianach zachodzących w żywej tkance nie zapewniają takiego rozróżnienia. Badacze związani z ICTER połączyli oba podejścia w układzie hybrydowym. Pokazali, kiedy odpowiednio analizowany sygnał z kamery może odtworzyć odpowiedź przepływu obserwowaną dla późnych fotonów w iNIRS, bardziej czułych na głębsze tkanki."
-    },
-    {
-      "title": "Czym jest kannabidiol?",
-      "link": "https://www.dzienniknaukowy.pl/czym-jest-kannabidiol",
-      "pubDate": "Tue, 01 Dec 2026 09:27:00 +0000",
-      "description": "Dwie butelki olejku mogą zawierać tyle samo CBD, a mimo to różnić się jego stężeniem. Znaczenie ma także skład konkretnego produktu. Zrozumienie, czym jest kannabidiol i jak czytać etykietę, ułatwia porównanie dostępnych opcji."
-    },
-    {
-      "title": "Szczepienia przed sezonem infekcyjnym – o co zapytać lekarza lub farmaceutę?",
-      "link": "https://www.dzienniknaukowy.pl/szczepienia-przed-sezonem-infekcyjnym-o-co-zapytac-lekarza-lub-farmaceute",
-      "pubDate": "Thu, 26 Nov 2026 16:24:57 +0000",
-      "description": "Przed nadejściem jesieni i zimy warto sprawdzić, które szczepienia są zalecane i kiedy najlepiej je wykonać. Nie każdy potrzebuje takiej samej ochrony. Znaczenie mają wiek, stan zdrowia, przyjmowane leki i wcześniejsze szczepienia. Inne zalecenia mogą dotyczyć młodej, zdrowej osoby, a inne seniora z chorobą serca czy pacjenta z obniżoną odpornością. Dlatego przed szczepieniem dobrze jest porozmawiać z lekarzem lub farmaceutą o korzyściach, możliwych przeciwwskazaniach i działaniach niepożądanych. O co zapytać podczas takiej konsultacji, aby świadomie podjąć decyzję?"
-    },
-    {
-      "title": "Mózg nie ma jednego ośrodka odpowiedzialnego za poczucie własności",
-      "link": "https://www.dzienniknaukowy.pl/mozg-nie-ma-jednego-osrodka-odpowiedzialnego-za-poczucie-wlasnosci",
-      "pubDate": "Thu, 26 Nov 2026 16:18:36 +0000",
-      "description": "Gdy odróżniamy należące do nas przedmioty, np. kubek w firmowej kuchni, lub rozpoznajemy siebie na zdjęciu, mózg angażuje sieć obszarów odpowiedzialnych za różne aspekty przetwarzania informacji. Poczucie, że coś należy do nas, nie jest więc generowane przez jeden „ośrodek własności” - wykazali badacze UJ."
     }
   ]
 }
