@@ -1,8 +1,50 @@
 {
-  "lastUpdate": "2026-12-05T00:40:07.370Z",
+  "lastUpdate": "2026-12-05T08:48:10.905Z",
   "enhancedWithGroq": false,
   "source": "Defence24.pl",
   "articles": [
+    {
+      "title": "Nocny alert Dowództwa Operacyjnego. Rosja zaatakowała obwód graniczący z Polską",
+      "link": "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/nocny-alert-dowodztwa-operacyjnego-rosja-zaatakowala-obwod-graniczacy-z-polska",
+      "pubDate": "Sat, 05 Dec 2026 09:29:56 +0100",
+      "description": "Dwie osoby zginęły, a 12 zostało rannych w rosyjskim ataku rakietowym i dronowym na Kijów w piątek wieczorem - podała Państwowa Służba Ukrainy ds. Sytuacji Nadzwyczajnych (DSNS). W nocy z piątku na sobotę rosyjskie drony zaatakowały również graniczący z Polską obwód zakarpacki."
+    },
+    {
+      "title": "Pierwsze takie zamówienie na szwedzkie wozy. Pięć państw i ponad 5 mld euro [ANALIZA]",
+      "link": "https://defence24.pl/sily-zbrojne/pierwsze-takie-zamowienie-na-szwedzkie-wozy-piec-panstw-i-ponad-5-mld-euro-analiza",
+      "pubDate": "Sat, 05 Dec 2026 09:00:01 +0100",
+      "description": "Pięć europejskich krajów zdecydowało się ostatnio na zakup ponad 400 szwedzkich bojowych wozów piechoty CV9035 MkIV Nordic Edition. Co oznacza dla ich armii podpisany kontrakt za łącznie ponad 5,5 mld euro?"
+    },
+    {
+      "title": "Nowa amunicja czołgowa dla US Army z opóźnieniami. Winne problemy z elektroniką",
+      "link": "https://defence24.pl/przemysl/nowa-amunicja-czolgowa-dla-us-army-z-opoznieniami-winne-problemy-z-elektronika",
+      "pubDate": "Sat, 05 Dec 2026 08:00:00 +0100",
+      "description": "Northrop Grumman ma problemy z dotrzymaniem terminów produkcji i dostaw wielozadaniowej amunicji odłamkowo-burzącej kalibru 120x570mm dla czołgów podstawowych M1A2SEPv2 i M1A2SEPv3 Abrams."
+    },
+    {
+      "title": "NATO rozważy pomysł Polski. Chodzi o rosyjskie rakiety nad Ukrainą",
+      "link": "https://defence24.pl/polityka-obronna/nato-rozwazy-pomysl-polski-chodzi-o-rosyjskie-rakiety-nad-ukraina",
+      "pubDate": "Sat, 05 Dec 2026 07:00:01 +0100",
+      "description": "Pomysł zestrzeliwania przez NATO rosyjskich pocisków nad terytorium Ukrainy jest coraz częściej brany pod uwagę w państwach Sojuszu. Szef francuskiego MSZ stwierdził, że propozycja Polski w tej sprawie „wymaga uważnego rozpatrzenia”. Z kolei sekretarz stanu USA Marco Rubio powiedział, że nie „widzi problemu”."
+    },
+    {
+      "title": "Izrael ujawnia tajną współpracę wojskową. W tle co najmniej sześć państw",
+      "link": "https://defence24.pl/polityka-obronna/izrael-ujawnia-tajna-wspolprace-wojskowa-w-tle-co-najmniej-szesc-panstw",
+      "pubDate": "Sat, 05 Dec 2026 06:00:02 +0100",
+      "description": "Od momentu przeprowadzenia przez Hamas ataku na Izrael 7 października 2023 roku, Izraelczykom udało się nawiązać niejawną współpracę wojskową z co najmniej sześcioma kolejnymi państwami – wynika ze słów gen. dyw. Hidai Zilbermana. W ostatnich latach szczególnie interesujące pod tym względem wydają się relacje Izraela z państwami arabskimi."
+    },
+    {
+      "title": "HIMARS zdziesiątkował rosyjską kolumnę. Są mocne nagrania",
+      "link": "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/himars-zdziesiatkowal-rosyjska-kolumne-sa-mocne-nagrania",
+      "pubDate": "Sat, 05 Dec 2026 05:45:02 +0100",
+      "description": "W mediach społecznościowych pojawiły się nagrania przedstawiające skutki ukraińskiego uderzenia przy wykorzystaniu wieloprowadnicowej wyrzutni rakietowej HIMARS na terytorium Federacji Rosyjskiej. Wśród zabitych Rosjan miał znaleźć się jeden z dowódców ochotniczej formacji BARS-Kursk, odpowiedzialny za przeciwdziałanie ukraińskim bezzałogowcom."
+    },
+    {
+      "title": "Ukraińcy przełamali rosyjską obronę? Ujawniono skalę wielkiej operacji",
+      "link": "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/ukraincy-przelamali-rosyjska-obrone-ujawniono-skale-wielkiej-operacji",
+      "pubDate": "Sat, 05 Dec 2026 05:30:00 +0100",
+      "description": "Ukraińskie dowództwo ujawniło szczegóły trwającej dziesięć miesięcy operacji ofensywnej o kryptonimie „Wieloryb”. Jak wynika ze słów dowódcy ukraińskich wojsk desantowo-szturmowych, gen. mjr. Ołeha Apostoła, Ukraińcom udało się nie tylko odzyskać blisko 900 km² terytorium, ale również pokrzyżować rosyjskie plany prowadzenia dalszych działań ofensywnych w obwodzie zaporoskim."
+    },
     {
       "title": "Rosja zaatakowała zachodnią Ukrainę, polskie samoloty myśliwskie zostały poderwane",
       "link": "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/rosja-zaatakowala-zachodnia-ukraine-polskie-samoloty-mysliwskie-zostaly-poderwane",
@@ -50,48 +92,6 @@
       "link": "https://defence24.pl/sily-zbrojne/pentagon-pod-presja-senatorow-chodzi-o-taktyczna-bron-jadrowa-w-usa",
       "pubDate": "Fri, 04 Dec 2026 16:53:45 +0100",
       "description": "Dwóch amerykańskich senatorów zaapelowało do sekretarza obrony Pete’a Hegsetha o wstrzymanie prac Pentagonu nad nową klasą taktycznej broni jądrowej. Jakie były ich argumenty?"
-    },
-    {
-      "title": "Plany a rzeczywistość. Jak czytać polskie budżety obronne",
-      "link": "https://defence24.pl/polityka-obronna/plany-a-rzeczywistosc-jak-czytac-polskie-budzety-obronne",
-      "pubDate": "Fri, 04 Dec 2026 16:41:53 +0100",
-      "description": "Wydatki obronne państwa są bardzo pojemnym pojęciem. Ich wysokość często jest przedmiotem nadinterpretacji lub jest wykorzystana w celach propagandowych. Niestety w ogromnej części przekazów wysokość wydatków obronnych jest ważniejsza od wzrostu potencjału bojowego i gotowości państwa do obrony, które za nie otrzymujemy."
-    },
-    {
-      "title": "Bryza wsparciem dla systemu antydronowego?",
-      "link": "https://defence24.pl/sily-zbrojne/bryza-wsparciem-dla-systemu-antydronowego",
-      "pubDate": "Fri, 04 Dec 2026 16:22:54 +0100",
-      "description": "Polska buduje warstwową obronę przeciwko bezzałogowcom i innym zagrożeniom z powietrza. Elementem architektury tej obrony mogą być zdolności przeznaczone do działania z przestrzeni powietrznej, jednak służące nie tylko do zwalczania celów powietrznych, ale też do obserwacji oraz koordynacji działań."
-    },
-    {
-      "title": "Kłopoty amerykańskiego tankowca nad Polską. Musiał wrócić do bazy",
-      "link": "https://defence24.pl/sily-zbrojne/klopoty-amerykanskiego-tankowca-nad-polska-musial-wrocic-do-bazy",
-      "pubDate": "Fri, 04 Dec 2026 16:13:35 +0100",
-      "description": "Amerykański samolot tankowania powietrznego typu KC-135R Stratotanker zgłosił sytuację awaryjną wkrótce po wejściu w polską przestrzeń powietrzną – poinformowało konto Polish Flight Radar. W krótkim czasie obniżył pułap o ponad 5000 metrów."
-    },
-    {
-      "title": "500 mln euro na fundusze obronne. BGK podpisał list",
-      "link": "https://defence24.pl/przemysl/500-mln-euro-na-fundusze-obronne-bgk-podpisal-list",
-      "pubDate": "Fri, 04 Dec 2026 15:31:20 +0100",
-      "description": "Bank Gospodarstwa Krajowego poinformował o podpisaniu listu intencyjnego przez pięć największych europejskich banków rozwoju. Dokument dotyczy planowanego wspólnego zaangażowania w dwa paneuropejskie fundusze inwestujące w sektor obronności."
-    },
-    {
-      "title": "„Naruszył zasady bezpieczeństwa”. Rosyjski Ił-20 przechwycony przez polską parę dyżurną",
-      "link": "https://defence24.pl/polityka-obronna/naruszyl-zasady-bezpieczenstwa-rosyjski-il-20-przechwycony-przez-polska-pare-dyzurna",
-      "pubDate": "Fri, 04 Dec 2026 14:10:25 +0100",
-      "description": "Wicepremier, minister obrony narodowej Władysław Kosiniak-Kamysz poinformował, że po raz kolejny para polskich myśliwców przechwyciła rosyjski samolot Ił-20. Maszyna znajdowała się około 40 kilometrów na północ od Jarosławca."
-    },
-    {
-      "title": "Mogą polować na rosyjskie okręty podwodne. Częściowo powstaną w Polsce",
-      "link": "https://defence24.pl/przemysl/moga-polowac-na-rosyjskie-okrety-podwodne-czesciowo-powstana-w-polsce",
-      "pubDate": "Fri, 04 Dec 2026 14:00:19 +0100",
-      "description": "Norwegia ogłosiła wybór śmigłowców Leonardo AW101 Merlin jako maszyn pokładowych dla swoich nowych fregat. To duży sukces dla brytyjskiego przemysłu i Grupy Leonardo. Skorzystać może na tym przemysł polski."
-    },
-    {
-      "title": "List generała Kukuły do NATO. Sztab Generalny zabiera głos",
-      "link": "https://defence24.pl/polityka-obronna/list-generala-kukuly-do-nato-sztab-generalny-zabiera-glos",
-      "pubDate": "Fri, 04 Dec 2026 13:49:31 +0100",
-      "description": "Redakcja Defence24.pl zapytała Sztab Generalny WP o autentyczność rzekomego listu generała Wiesława Kukuły do pozostałych członków NATO."
     }
   ]
 }
