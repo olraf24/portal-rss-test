@@ -1,8 +1,32 @@
 {
-  "lastUpdate": "2026-12-08T04:54:20.811Z",
+  "lastUpdate": "2026-12-08T16:15:01.269Z",
   "enhancedWithGroq": false,
   "source": "DziennikNaukowy.pl",
   "articles": [
+    {
+      "title": "Kontraktowa produkcja elektroniki. Od projektu PCB do powtarzalnej serii urządzeń",
+      "link": "https://www.dzienniknaukowy.pl/kontraktowa-produkcja-elektroniki-od-projektu-pcb-do-powtarzalnej-serii-urzadzen",
+      "pubDate": "Tue, 08 Dec 2026 14:30:16 +0000",
+      "description": "Kontraktowa produkcja elektroniki pozwala rozwijać własne sterowniki, zasilacze i moduły automatyki bez inwestowania we własną linię montażową. W modelu EMS (Electronics Manufacturing Services) wyspecjalizowany wykonawca realizuje uzgodnione etapy wytwarzania urządzenia, od przygotowania produkcji po montaż i testy."
+    },
+    {
+      "title": "Naukowcy z AGH sprawdzili, co dzieje się z PET i polistyrenem w oczyszczalni ścieków",
+      "link": "https://www.dzienniknaukowy.pl/naukowcy-z-agh-sprawdzili-co-dzieje-sie-z-pet-i-polistyrenem-w-oczyszczalni-sciekow",
+      "pubDate": "Tue, 08 Dec 2026 14:00:48 +0000",
+      "description": "Większość mikroplastiku zatrzymywanego przez oczyszczalnie trafia do osadów. Obróbka gorącą wodą może sprawić, że cząstki przestaną być widoczne, ale czy to oznacza, że zupełnie znikną? Zespół z AGH sprawdził, co dzieje się z tworzywami w trakcie przetwarzania ścieków."
+    },
+    {
+      "title": "Czy DNA potrafi działać jak elektryczny przełącznik?",
+      "link": "https://www.dzienniknaukowy.pl/czy-dna-potrafi-dzialac-jak-elektryczny-przelacznik",
+      "pubDate": "Tue, 08 Dec 2026 13:46:35 +0000",
+      "description": "DNA znamy przede wszystkim jako nośnik informacji genetycznej. Jednak jego cząsteczki, otoczone wodą, mają również interesujące właściwości elektryczne. Prof. Mariusz Pietruszka z Uniwersytetu Śląskiego zaobserwował, że w odpowiednich warunkach układ DNA–woda potrafi gwałtownie zmieniać swoją odpowiedź elektryczną."
+    },
+    {
+      "title": "Dlaczego niektóre strzykawki się dokręca i skąd wzięła się nazwa Luer?",
+      "link": "https://www.dzienniknaukowy.pl/dlaczego-niektore-strzykawki-sie-dokreca-i-skad-wziela-sie-nazwa-luer",
+      "pubDate": "Tue, 08 Dec 2026 10:14:00 +0000",
+      "description": "Igłę albo kaniulę dokręca się do strzykawki z gwintem po to, żeby nie zsunęła się podczas wstrzykiwania. Takie złącze nazywa się Luer Lock. Nazwa pochodzi od nazwiska dziewiętnastowiecznego wytwórcy instrumentów, którego paryska firma rozpowszechniła stożkową końcówkę strzykawki, a słowo „lock” oznacza blokadę."
+    },
     {
       "title": "Od serwera do klastra: infrastruktura IT do badań i analizy danych",
       "link": "https://www.dzienniknaukowy.pl/od-serwera-do-klastra-infrastruktura-it-do-badan-i-analizy-danych",
@@ -38,30 +62,6 @@
       "link": "https://www.dzienniknaukowy.pl/fotowoltaika-z-obierkow-po-warzywach-i-owocach",
       "pubDate": "Thu, 03 Dec 2026 11:25:58 +0000",
       "description": "Lekkie, elastyczne i częściowo przezroczyste ogniwa fotowoltaiczne, wytwarzane z wykorzystaniem bioodpadów, w tym obierków po owocach i warzywach, opracowują naukowcy z Politechniki Łódzkiej. Dzięki nietypowym właściwościom ogniwa te mogłyby być montowane m.in. w oknach budynków."
-    },
-    {
-      "title": "Mózg potrzebuje hamulców, żeby się uczyć. Naukowcy UMW badają mechanizmy pamięci",
-      "link": "https://www.dzienniknaukowy.pl/mozg-potrzebuje-hamulcow-zeby-sie-uczyc-naukowcy-umw-badaja-mechanizmy-pamieci",
-      "pubDate": "Thu, 03 Dec 2026 11:11:31 +0000",
-      "description": "Jak mózg zapisuje nowe informacje i dlaczego w procesie uczenia się równie ważne jak pobudzanie neuronów jest ich hamowanie? Odpowiedzi na te pytania szukają naukowcy z Katedry i Zakładu Biofizyki i Neurobiologii Uniwersytetu Medycznego we Wrocławiu, którzy w dwóch projektach badawczych wykorzystują optogenetykę – metodę rozwiniętą dzięki odkryciom uhonorowanym tegoroczną Nagrodą Nobla w dziedzinie fizjologii lub medycyny. Badacze przyglądają się synapsom hamującym, przez lata uważanym głównie za mechanizm stabilizujący pracę mózgu. Dziś wiadomo, że one również mogą zmieniać siłę swojego działania i odgrywają ważną rolę w procesach uczenia się i pamięci."
-    },
-    {
-      "title": "Naukowiec pracuje nad pozyskiwaniem cennego surowca ze szkodników drzew",
-      "link": "https://www.dzienniknaukowy.pl/naukowiec-pracuje-nad-pozyskiwaniem-cennego-surowca-ze-szkodnikow-drzew",
-      "pubDate": "Wed, 02 Dec 2026 11:29:57 +0000",
-      "description": "Szkodniki drzew wyłapywane w lasach mogą być źródłem chityny, która po przetworzeniu może być stosowana w medycynie, przemyśle spożywczym albo rolnictwie. Nad wykorzystaniem korników i innych owadów leśnych na masową skalę pracuje Eugeniusz Świstuń, doktorant z Akademii Górniczo-Hutniczej."
-    },
-    {
-      "title": "Jak z kwarków powstają cząstki?",
-      "link": "https://www.dzienniknaukowy.pl/jak-z-kwarkow-powstaja-czastki",
-      "pubDate": "Wed, 02 Dec 2026 11:19:15 +0000",
-      "description": "Choć kwarki należą do podstawowych składników materii, nigdy nie udało się zaobserwować żadnego z nich w pojedynkę. Zawsze pozostają związane w większe cząstki. Fizycy z międzynarodowego eksperymentu ALICE w CERN, wśród nich naukowcy z Polski, zbadali, jak przebiega proces, w którym kwarki i gluony tworzą cząstki możliwe do zarejestrowania w detektorach."
-    },
-    {
-      "title": "Porady dotyczące używania elektrycznego laktatora w miejscach publicznych",
-      "link": "https://www.dzienniknaukowy.pl/porady-dotyczace-uzywania-elektrycznego-laktatora-w-miejscach-publicznych",
-      "pubDate": "Wed, 02 Dec 2026 10:04:00 +0000",
-      "description": "Korzystanie z elektrycznego laktatora w miejscach publicznych może być wyzwaniem bez odpowiedniego przygotowania i właściwego wyposażenia. Niezależnie od tego, czy odciąga się pokarm w pracy, w centrach handlowych czy w podróży, znalezienie komfortowej przestrzeni oraz odpowiednie przechowywanie mleka są kluczowe dla sprawnego przebiegu całegof procesu. Przenośne laktatory, dyskretna odzież i dobrze zorganizowane akcesoria mogą ułatwić sesje odciągania, jednocześnie zapewniając higienę i wygodę. Zrozumienie, jak przygotować sprzęt, wybrać odpowiednie miejsce do odciągania oraz bezpiecznie obchodzić się z odciągniętym mlekiem, pomaga matkom utrzymać karmienie piersią z większą pewnością siebie i wygodą, gdy są poza domem."
     }
   ]
 }
