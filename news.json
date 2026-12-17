@@ -1,6 +1,87 @@
 {
-  "lastUpdate": "2026-12-17T10:18:23.604Z",
-  "enhancedWithGroq": false,
-  "error": "HTTP 403",
-  "articles": []
+  "lastUpdate": "2026-12-17T16:48:26.335Z",
+  "enhancedWithGroq": true,
+  "groqApiKeyExists": true,
+  "articles": [
+    {
+      "title": "Śledczy przeczytali listy pani Izabeli. Nie znaleźli związku ze sprawą Owsiaka",
+      "link": "https://tvn24.pl/polska/jerzy-owsiak-i-samobojstwo-pani-izabeli-z-torunia-prokuratura-nie-wspominala-o-tej-sprawie-w-listach-jakie-zostawila-st9393926",
+      "pubDate": "Thu, 17 Dec 2026 16:31:11 GMT",
+      "description": "Prokuratura umorzyła we wrześniu śledztwo w kierunku doprowadzenia do samobójstwa pani Izabeli z Torunia. Między innymi zapoznano się z listami, jakie zostawiła. Według toruńskich śledczych &quot;w żadnej mierze&quot; nie nawiązują one do sprawy związanej z Jerzym Owsiakiem.",
+      "originalTitle": "Śledczy przeczytali listy pani Izabeli. Nie znaleźli związku ze sprawą Owsiaka",
+      "originalDescription": "Prokuratura umorzyła we wrześniu śledztwo w kierunku doprowadzenia do samobójstwa pani Izabeli z Torunia. Między innymi zapoznano się z listami, jakie zostawiła. Według toruńskich śledczych &quot;w żadnej mierze&quot; nie nawiązują one do sprawy związanej z Jerzym Owsiakiem."
+    },
+    {
+      "title": "Zaskakujący plan Vingegaarda na sukces. Chce wrócić w miejsce groźnego wypadku",
+      "link": "https://eurosport.tvn24.pl/kolarstwo/dunski-kolarz-jonas-vingegaard-w-ramach-przygotowan-do-przyszlorocznego-tour-de-france-przyjmie-inna-strategie_sto23365629/story.shtml",
+      "pubDate": "Thu, 17 Dec 2026 16:20:19 GMT",
+      "description": "Słynny duński kolarz Jonas Vingegaard zapowiedział, że w ramach przygotowań do przyszłorocznego Tour de France przyjmie odmienną strategię niż w przeszłości. Jego plan obejmuje między innymi powrót w miejsce, w którym w 2024 roku uległ dramatycznemu wypadkowi - do wyścigu Dookoła Kraju Basków.",
+      "originalTitle": "Zaskakujący plan Vingegaarda na sukces. Chce wrócić w miejsce groźnego wypadku",
+      "originalDescription": "Słynny duński kolarz Jonas Vingegaard zapowiedział, że w ramach przygotowań do przyszłorocznego Tour de France przyjmie odmienną strategię niż w przeszłości. Jego plan obejmuje między innymi powrót w miejsce, w którym w 2024 roku uległ dramatycznemu wypadkowi - do wyścigu Dookoła Kraju Basków."
+    },
+    {
+      "title": "Pokazał policji cudzy dowód. Chciał ukryć tożsamość z kilku powodów",
+      "link": "https://tvn24.pl/tvnwarszawa/okolice/nieporet-legionowo-pokazal-zagraniczny-dowod-osobisty-byl-poszukiwany-listem-gonczy-zostal-zatrzymany-st9393925",
+      "pubDate": "Thu, 17 Dec 2026 16:12:47 GMT",
+      "description": "Problemy kierowcy zaczęły się od zdjęcia w dowodzie osobistym. Gdy policjanci ustalili prawdziwą tożsamość 50-latka, wyszło na jaw, dlaczego chciał ją ukryć.",
+      "originalTitle": "Pokazał policji cudzy dowód. Chciał ukryć tożsamość z kilku powodów",
+      "originalDescription": "Problemy kierowcy zaczęły się od zdjęcia w dowodzie osobistym. Gdy policjanci ustalili prawdziwą tożsamość 50-latka, wyszło na jaw, dlaczego chciał ją ukryć."
+    },
+    {
+      "title": "Budżet",
+      "link": "https://tvn24.pl/biznes/z-kraju/senat-zadecydowal-w-sprawie-ograniczenia-budzetu-kancelarii-prezydenta-st9393967",
+      "pubDate": "Thu, 17 Dec 2026 16:11:25 GMT",
+      "description": "Senat opowiedział się w czwartek za poprawkami do ustawy budżetowej na 2027 rok. Wśród nich znalazło się ograniczenie wydatków kancelarii prezydenta oraz Instytutu Pamięci Narodowej.",
+      "originalTitle": "Budżet",
+      "originalDescription": "Senat opowiedział się w czwartek za poprawkami do ustawy budżetowej na 2027 rok. Wśród nich znalazło się ograniczenie wydatków kancelarii prezydenta oraz Instytutu Pamięci Narodowej."
+    },
+    {
+      "title": "Nieuprawniony dostęp do danych. Tauron informuje o incydencie",
+      "link": "https://tvn24.pl/biznes/z-kraju/incydent-cyberbezpieczenstwa-w-tauronie-st9393994",
+      "pubDate": "Thu, 17 Dec 2026 16:02:48 GMT",
+      "description": "Tauron poinformował w czwartek o możliwym incydencie cyberbezpieczeństwa i nieuprawnionym dostępie do danych klientów.",
+      "originalTitle": "Nieuprawniony dostęp do danych. Tauron informuje o incydencie",
+      "originalDescription": "Tauron poinformował w czwartek o możliwym incydencie cyberbezpieczeństwa i nieuprawnionym dostępie do danych klientów."
+    },
+    {
+      "title": "Śledzili aukcje i oferty antykwariatów. Odnaleźli pamiątki po dawnych właścicielach zamku",
+      "link": "https://tvn24.pl/wroclaw/walbrzych-sledzili-aukcje-i-oferty-antykwariatow-odnalezli-pamiatki-po-hochbergach-st9393922",
+      "pubDate": "Thu, 17 Dec 2026 15:48:38 GMT",
+      "description": "Trzy eksponaty związane z rodem Hochbergów, dawnymi właścicielami Zamku Książ w Wałbrzychu, trafiły do zamkowych zbiorów.",
+      "originalTitle": "Śledzili aukcje i oferty antykwariatów. Odnaleźli pamiątki po dawnych właścicielach zamku",
+      "originalDescription": "Trzy eksponaty związane z rodem Hochbergów, dawnymi właścicielami Zamku Książ w Wałbrzychu, trafiły do zamkowych zbiorów."
+    },
+    {
+      "title": "Grypa czy COVID-19? Objawy mogą zmylić, a jeden test nie zawsze wystarczy",
+      "link": "https://tvn24.pl/zdrowie/grypa-czy-covid-19-lekarz-mowi-jak-odroznic-objawy-kiedy-zrobic-test-combo-kiedy-przestajemy-zarazac-st9393708",
+      "pubDate": "Thu, 17 Dec 2026 15:46:12 GMT",
+      "description": "Grypa i COVID-19 dają podobne objawy, a przebieg zakażenia koronawirusem wyraźnie się w ostatnich latach zmienił. Zapytaliśmy lekarzy, jak odróżnić obie choroby, prawidłowo wykonać domowy test oraz kiedy po infekcji można bezpiecznie spotkać się z bliskimi.",
+      "originalTitle": "Grypa czy COVID-19? Objawy mogą zmylić, a jeden test nie zawsze wystarczy",
+      "originalDescription": "Grypa i COVID-19 dają podobne objawy, a przebieg zakażenia koronawirusem wyraźnie się w ostatnich latach zmienił. Zapytaliśmy lekarzy, jak odróżnić obie choroby, prawidłowo wykonać domowy test oraz kiedy po infekcji można bezpiecznie spotkać się z bliskimi."
+    },
+    {
+      "title": "Seria przestępstw w kilka godzin. Multirecydywista zatrzymany",
+      "link": "https://tvn24.pl/tvnwarszawa/okolice/otwock-seria-przestepstw-w-kilka-godzin-multirecydywista-zatrzymany-st9393808",
+      "pubDate": "Thu, 17 Dec 2026 15:44:28 GMT",
+      "description": "W krótkim odstępie czasu pod Otwockiem ktoś napadł na seniorkę, ukradł gotówkę z samochodu i próbował kolejnego włamanie. Gdy policja zatrzymała podejrzanego 33-latka, okazało się, że był poszukiwany w 19 innych sprawach.",
+      "originalTitle": "Seria przestępstw w kilka godzin. Multirecydywista zatrzymany",
+      "originalDescription": "W krótkim odstępie czasu pod Otwockiem ktoś napadł na seniorkę, ukradł gotówkę z samochodu i próbował kolejnego włamanie. Gdy policja zatrzymała podejrzanego 33-latka, okazało się, że był poszukiwany w 19 innych sprawach."
+    },
+    {
+      "title": "Postrzelony w Krakowie Brytyjczyk dziękuje przechodniowi za uratowanie życia. &quot;Od tamtej pory go nie widziałem&quot;",
+      "link": "https://tvn24.pl/polska/harry-marchant-postrzelony-w-zamachu-w-krakowie-brytyjczyk-dziekuje-przechodniowi-za-uratowanie-zycia-st9393097",
+      "pubDate": "Thu, 17 Dec 2026 15:35:19 GMT",
+      "description": "Zwykły przechodzeń, Polak, nie mam pojęcia kim był, tak naprawdę uratował mi życie - relacjonował 20-letni Brytyjczyk Harry Marchant, który został ranny podczas listopadowego ataku w Krakowie. Jak mówił, stracił trzy litry krwi, a lekarze dawali mi &quot;10 procent szans na przeżycie&quot;.",
+      "originalTitle": "Postrzelony w Krakowie Brytyjczyk dziękuje przechodniowi za uratowanie życia. &quot;Od tamtej pory go nie widziałem&quot;",
+      "originalDescription": "Zwykły przechodzeń, Polak, nie mam pojęcia kim był, tak naprawdę uratował mi życie - relacjonował 20-letni Brytyjczyk Harry Marchant, który został ranny podczas listopadowego ataku w Krakowie. Jak mówił, stracił trzy litry krwi, a lekarze dawali mi &quot;10 procent szans na przeżycie&quot;."
+    },
+    {
+      "title": "Senat powołał nowych członków Rady Polityki Pieniężnej. Wśród nich była minister zdrowia",
+      "link": "https://tvn24.pl/biznes/z-kraju/izabela-leszczyna-i-marcin-piatkowski-nowymi-czlonkami-rady-polityki-pienieznej-st9393865",
+      "pubDate": "Thu, 17 Dec 2026 15:18:07 GMT",
+      "description": "Senat powołał w czwartek posłankę Koalicji Obywatelskiej Izabelę Leszczynę oraz doktora",
+      "originalTitle": "Senat powołał nowych członków Rady Polityki Pieniężnej. Wśród nich była minister zdrowia",
+      "originalDescription": "Senat powołał w czwartek posłankę Koalicji Obywatelskiej Izabelę Leszczynę oraz doktora"
+    }
+  ]
 }
