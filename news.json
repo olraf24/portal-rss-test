@@ -1,6 +1,87 @@
 {
-  "lastUpdate": "2026-12-26T07:44:47.252Z",
-  "enhancedWithGroq": false,
-  "error": "HTTP 403",
-  "articles": []
+  "lastUpdate": "2026-12-26T14:42:37.484Z",
+  "enhancedWithGroq": true,
+  "groqApiKeyExists": true,
+  "articles": [
+    {
+      "title": "Słynny kolarz bohaterem komiksu. &quot;Historia zaczyna się na Mont Ventoux&quot;",
+      "link": "https://eurosport.tvn24.pl/kolarstwo/belgijski-kolarz-wout-van-aert-zostal-bohaterem-komiksu.-wszystko-zaczyna-sie-na-mont-ventoux_sto23367526/story.shtml",
+      "pubDate": "Sat, 26 Dec 2026 14:27:48 GMT",
+      "description": "Wout van Aert trafił do świata komiksów. Słynny belgijski kolarz stał się w swojej ojczyźnie bohaterem graficznej przygody, w której podróżuje w czasie, spotyka dinozaury i rzymskich bogów oraz przeżywa na nowo największe triumfy i bolesne upadki w swojej sportowej karierze.",
+      "originalTitle": "Słynny kolarz bohaterem komiksu. &quot;Historia zaczyna się na Mont Ventoux&quot;",
+      "originalDescription": "Wout van Aert trafił do świata komiksów. Słynny belgijski kolarz stał się w swojej ojczyźnie bohaterem graficznej przygody, w której podróżuje w czasie, spotyka dinozaury i rzymskich bogów oraz przeżywa na nowo największe triumfy i bolesne upadki w swojej sportowej karierze."
+    },
+    {
+      "title": "Najsłynniejsze regaty świata rozpoczęte. Polska załoga na trasie",
+      "link": "https://eurosport.tvn24.pl/zeglarstwo/81.-edycja-sydney-hobart-rozpoczeta.-polska-zaloga-gusto-wsrod-91-jachtow_sto23367647/story.shtml",
+      "pubDate": "Sat, 26 Dec 2026 13:42:04 GMT",
+      "description": "Tysiące kibiców obserwowało start 81. edycji najsłynniejszych regat świata Sydney-Hobart. Na trasę wyruszyło 91 jachtów, a wśród nich jest polska załoga na łodzi &quot;Gusto&quot;.",
+      "originalTitle": "Najsłynniejsze regaty świata rozpoczęte. Polska załoga na trasie",
+      "originalDescription": "Tysiące kibiców obserwowało start 81. edycji najsłynniejszych regat świata Sydney-Hobart. Na trasę wyruszyło 91 jachtów, a wśród nich jest polska załoga na łodzi &quot;Gusto&quot;."
+    },
+    {
+      "title": "&quot;Chciał ominąć dziki&quot;, doszło do czołowego zderzenia. Trzy osoby w szpitalu",
+      "link": "https://tvn24.pl/tvnwarszawa/okolice/ostroleka-gaczyska-wypadek-zderzenie-trzy-osoby-poszkodowane-st9406331",
+      "pubDate": "Sat, 26 Dec 2026 13:36:13 GMT",
+      "description": "W wypadku pod Ostrołęką.",
+      "originalTitle": "&quot;Chciał ominąć dziki&quot;, doszło do czołowego zderzenia. Trzy osoby w szpitalu",
+      "originalDescription": "W wypadku pod Ostrołęką."
+    },
+    {
+      "title": "Niebezpieczna granica między człowiekiem a AI. &quot;Skutki społeczne byłyby rewolucyjne&quot;",
+      "link": "https://tvn24.pl/biznes/tech/list-ostrzegajacy-przed-nadawaniem-ai-statusu-czlowieka-wsrod-sygnatariuszy-przedstawiciele-religjini-st9406126",
+      "pubDate": "Sat, 26 Dec 2026 13:31:01 GMT",
+      "description": "Kilkaset osób - wśród nich przedstawiciele różnych wyzwań i religii - sprzeciwiło się w liście otwartym pomysłowi nadania sztucznej inteligencji statusu osoby. Ostrzegli również przed konsekwencjami takiej decyzji - przekazało amerykańskie radio NPR.",
+      "originalTitle": "Niebezpieczna granica między człowiekiem a AI. &quot;Skutki społeczne byłyby rewolucyjne&quot;",
+      "originalDescription": "Kilkaset osób - wśród nich przedstawiciele różnych wyzwań i religii - sprzeciwiło się w liście otwartym pomysłowi nadania sztucznej inteligencji statusu osoby. Ostrzegli również przed konsekwencjami takiej decyzji - przekazało amerykańskie radio NPR."
+    },
+    {
+      "title": "Ponad 25 stopni w alpejskiej dolinie. A to nie jedyny rekord",
+      "link": "https://tvn24.pl/tvnmeteo/swiat/ponad-25-stopni-w-alpejskiej-dolinie-a-to-nie-jedyny-rekord-st9406107",
+      "pubDate": "Sat, 26 Dec 2026 13:22:37 GMT",
+      "description": "Ponad 25 stopni w Boże Narodzenie pokazały termometry we włoskim Piemoncie. W ten sposób miasto Domodossola, gdzie zanotowano wartość, mogło pobić swój grudniowy rekord pochodzący sprzed ponad stulecia. Niezwykle ciepło było także w innych krajach.",
+      "originalTitle": "Ponad 25 stopni w alpejskiej dolinie. A to nie jedyny rekord",
+      "originalDescription": "Ponad 25 stopni w Boże Narodzenie pokazały termometry we włoskim Piemoncie. W ten sposób miasto Domodossola, gdzie zanotowano wartość, mogło pobić swój grudniowy rekord pochodzący sprzed ponad stulecia. Niezwykle ciepło było także w innych krajach."
+    },
+    {
+      "title": "Ukraina przed trudną zimą, czy mieszkańcy atakowanych miast przetrwają?",
+      "link": "https://tvn24.pl/swiat/zima-2026-2027-w-ukrainie-jak-ukraincy-radza-sobie-z-brakiem-pradu-i-ogrzewania-st9364157",
+      "pubDate": "Sat, 26 Dec 2026 13:17:21 GMT",
+      "description": "Naszych rozmówców pytamy o to, w jaki sposób przygotowują się na braki prądu, wody czy ogrzewania. I czy planują wyjechać w spokojniejsze miejsce.",
+      "originalTitle": "Ukraina przed trudną zimą, czy mieszkańcy atakowanych miast przetrwają?",
+      "originalDescription": "Naszych rozmówców pytamy o to, w jaki sposób przygotowują się na braki prądu, wody czy ogrzewania. I czy planują wyjechać w spokojniejsze miejsce."
+    },
+    {
+      "title": "Zabił ojca i dwoje dzieci. &quot;Pił alkohol, ukradł paliwo&quot;, przed wypadkiem odbierał SMS-a",
+      "link": "https://tvn24.pl/krakow/krzczonow-zginal-ojciec-i-dwoje-dzieci-nowe-informacje-o-kierowcy-st9406145",
+      "pubDate": "Sat, 26 Dec 2026 13:10:01 GMT",
+      "description": "22-letni Krzysztof B., podejrzany o spowodowanie wypadku w Krzczonowie (Małopolskie), w którym zginęli ojciec i dwoje jego dzieci, przed wyjazdem pił alkohol, odkręcił tablice rejestracyjne, a następnie pojechał na stację benzynową, gdzie ukradł paliwo. Przed wypadkiem odebrał SMS.",
+      "originalTitle": "Zabił ojca i dwoje dzieci. &quot;Pił alkohol, ukradł paliwo&quot;, przed wypadkiem odbierał SMS-a",
+      "originalDescription": "22-letni Krzysztof B., podejrzany o spowodowanie wypadku w Krzczonowie (Małopolskie), w którym zginęli ojciec i dwoje jego dzieci, przed wyjazdem pił alkohol, odkręcił tablice rejestracyjne, a następnie pojechał na stację benzynową, gdzie ukradł paliwo. Przed wypadkiem odebrał SMS."
+    },
+    {
+      "title": "&quot;Rosjanie po raz kolejny prowokują&quot;. Samolot przechwycony",
+      "link": "https://tvn24.pl/polska/wladyslaw-kosiniak-kamysz-rosyjski-samolot-il-20-zostal-przechwycony-nad-baltykiem-140-kilometrow-od-leby-st9406319",
+      "pubDate": "Sat, 26 Dec 2026 13:07:55 GMT",
+      "description": "Para myśliwców z Malborka przechwyciła w sobotę rosyjski samolot rozpoznania 140 kilometrów na północ od Łeby - poinformował minister obrony narodowej Władysław Kosiniak-Kamysz.",
+      "originalTitle": "&quot;Rosjanie po raz kolejny prowokują&quot;. Samolot przechwycony",
+      "originalDescription": "Para myśliwców z Malborka przechwyciła w sobotę rosyjski samolot rozpoznania 140 kilometrów na północ od Łeby - poinformował minister obrony narodowej Władysław Kosiniak-Kamysz."
+    },
+    {
+      "title": "Prywatne samochody w celach służbowych. Szykują się zmiany",
+      "link": "https://tvn24.pl/biznes/moto/prywatne-samochody-w-celach-sluzbowych-ministerstwo-infrastruktury-przygotowuje-zmiane-zasad-zwrotu-kosztow-st9406136",
+      "pubDate": "Sat, 26 Dec 2026 12:50:32 GMT",
+      "description": "Ministerstwo Infrastruktury przygotowuje zmianę przepisów dotyczących zwrotu kosztów używania prywatnych samochodów do celów służbowych. Przy ustalaniu stawek pod uwagę wzięte zostaną między innymi rodzaj napędu, moc lub pojemność silnika oraz miejsce zatrudnienia pracownika",
+      "originalTitle": "Prywatne samochody w celach służbowych. Szykują się zmiany",
+      "originalDescription": "Ministerstwo Infrastruktury przygotowuje zmianę przepisów dotyczących zwrotu kosztów używania prywatnych samochodów do celów służbowych. Przy ustalaniu stawek pod uwagę wzięte zostaną między innymi rodzaj napędu, moc lub pojemność silnika oraz miejsce zatrudnienia pracownika"
+    },
+    {
+      "title": "Rośnie liczba ofiar wirusa ebola. Nowe dane",
+      "link": "https://tvn24.pl/zdrowie/epidemia-wirusa-ebola-w-demokratycznej-republice-konga-rosnie-liczba-ofiar-nowe-dane-st9406100",
+      "pubDate": "Sat, 26 Dec 2026 12:38:54 GMT",
+      "description": "Epidemia wirusa ebola w Demokratycznej Republice Konga doprowadziła do śmierci ponad siedmiu tysięcy osób - wynika z rządowych danych. Wskaźnik śmiertelności wciąż rośnie, a w niektórych miejscach kraju przekracza 60 procent. Eksperci wskazują między innymi na braki w systemie nadzoru epidemiologicznego.",
+      "originalTitle": "Rośnie liczba ofiar wirusa ebola. Nowe dane",
+      "originalDescription": "Epidemia wirusa ebola w Demokratycznej Republice Konga doprowadziła do śmierci ponad siedmiu tysięcy osób - wynika z rządowych danych. Wskaźnik śmiertelności wciąż rośnie, a w niektórych miejscach kraju przekracza 60 procent. Eksperci wskazują między innymi na braki w systemie nadzoru epidemiologicznego."
+    }
+  ]
 }
