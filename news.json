@@ -1,6 +1,87 @@
 {
-  "lastUpdate": "2026-12-30T03:38:25.306Z",
-  "enhancedWithGroq": false,
-  "error": "HTTP 403",
-  "articles": []
+  "lastUpdate": "2026-12-30T11:35:32.797Z",
+  "enhancedWithGroq": true,
+  "groqApiKeyExists": true,
+  "articles": [
+    {
+      "title": "Spór o słynny noworoczny koncert. &quot;Drwina z ofiar&quot;",
+      "link": "https://tvn24.pl/kultura-i-styl/austria-rosjanin-dyrygentem-noworocznego-koncertu-filharmonikow-wiedenskich-sprzeciw-ukrainy-st9410355",
+      "pubDate": "Wed, 30 Dec 2026 11:21:27 GMT",
+      "description": "W Austrii.",
+      "originalTitle": "Spór o słynny noworoczny koncert. &quot;Drwina z ofiar&quot;",
+      "originalDescription": "W Austrii."
+    },
+    {
+      "title": "Najwięcej zyskali i stracili. Osiem politycznych nazwisk",
+      "link": "https://tvn24.pl/polska/polityczne-podsumowanie-roku-w-podcascie-politycznym-tvn24-arlety-zalewskiej-i-konrada-piaseckiego-st9410503",
+      "pubDate": "Wed, 30 Dec 2026 11:21:02 GMT",
+      "description": "Kto najwięcej stracił, a kto zyskał na polskiej scenie politycznej? Mijający rok podsumowywali Arleta Zalewska i Konrad Piasecki w &quot;Podcaście politycznym&quot; w TVN24+.",
+      "originalTitle": "Najwięcej zyskali i stracili. Osiem politycznych nazwisk",
+      "originalDescription": "Kto najwięcej stracił, a kto zyskał na polskiej scenie politycznej? Mijający rok podsumowywali Arleta Zalewska i Konrad Piasecki w &quot;Podcaście politycznym&quot; w TVN24+."
+    },
+    {
+      "title": "Donald Trump o zagrożeniu. Eksperci o &quot;prymitywnej&quot; konstrukcji kubańskich dronów",
+      "link": "https://tvn24.pl/swiat/donald-trump-mowi-o-zagrozeniu-ze-strony-kuby-eksperci-o-prymitywnej-konstrukcji-dronow-st9410243",
+      "pubDate": "Wed, 30 Dec 2026 11:11:03 GMT",
+      "description": "Broń była niezwykle zaawansowana technologicznie - powiedział Donald Trump o zagrożeniu, jakie miała stanowić dla USA produkcja zbrojeniowa Kuby. Twierdzenia prezydenta USA są sprzeczne z oceną ekspertów. Zwracają oni uwagę na &quot;prymitywne&quot; wykonanie dronów, a także głębsze problemy Hawany, które uniemożliwiają przeprowadzenie ataku na amerykańskie wybrzeże. Materiał &quot;Faktów o Świecie&quot;.",
+      "originalTitle": "Donald Trump o zagrożeniu. Eksperci o &quot;prymitywnej&quot; konstrukcji kubańskich dronów",
+      "originalDescription": "Broń była niezwykle zaawansowana technologicznie - powiedział Donald Trump o zagrożeniu, jakie miała stanowić dla USA produkcja zbrojeniowa Kuby. Twierdzenia prezydenta USA są sprzeczne z oceną ekspertów. Zwracają oni uwagę na &quot;prymitywne&quot; wykonanie dronów, a także głębsze problemy Hawany, które uniemożliwiają przeprowadzenie ataku na amerykańskie wybrzeże. Materiał &quot;Faktów o Świecie&quot;."
+    },
+    {
+      "title": "Pięć regionów wytwarza ponad połowę polskiego PKB",
+      "link": "https://tvn24.pl/biznes/pieniadze/pkb-polski-za-2026-rok-piec-regionow-odpowiada-za-ponad-polowe-wartosci-dane-glownego-urzedu-statystycznego-st9410558",
+      "pubDate": "Wed, 30 Dec 2026 10:59:04 GMT",
+      "description": "Ponad połowa wartości Produktu Krajowego Brutto Polski w 2025 roku została wytworzona w zaledwie pięciu regionach - wynika z danych Głównego Urzędu Statystycznego. Pokazują one również wyraźne różnice w wysokości PKB na mieszkańca między regionami kraju.",
+      "originalTitle": "Pięć regionów wytwarza ponad połowę polskiego PKB",
+      "originalDescription": "Ponad połowa wartości Produktu Krajowego Brutto Polski w 2025 roku została wytworzona w zaledwie pięciu regionach - wynika z danych Głównego Urzędu Statystycznego. Pokazują one również wyraźne różnice w wysokości PKB na mieszkańca między regionami kraju."
+    },
+    {
+      "title": "Agresywny pacjent w szpitalu. &quot;Zaczął grozić, że ma broń i wszystkich zabije&quot;",
+      "link": "https://tvn24.pl/krakow/krakow-pijany-mezczyzna-grozil-ratownikom-medycznym-ze-wszystkich-zabije-st9410540",
+      "pubDate": "Wed, 30 Dec 2026 10:55:31 GMT",
+      "description": "Mężczyzna przywieziony na Oddział Ratunkowy Szpitala Uniwersyteckiego w Krakowie groził personelowi i pacjentom. Nietrzeźwego agresora obezwładnili ochroniarze szpitala, a następnie przekazali policji. Na komisariacie tłumaczył, że tylko żartował.",
+      "originalTitle": "Agresywny pacjent w szpitalu. &quot;Zaczął grozić, że ma broń i wszystkich zabije&quot;",
+      "originalDescription": "Mężczyzna przywieziony na Oddział Ratunkowy Szpitala Uniwersyteckiego w Krakowie groził personelowi i pacjentom. Nietrzeźwego agresora obezwładnili ochroniarze szpitala, a następnie przekazali policji. Na komisariacie tłumaczył, że tylko żartował."
+    },
+    {
+      "title": "Choroba Duchenne&apos;a. Czym jest i jak ją spowolnić?",
+      "link": "https://tvn24.pl/zdrowie/dystrofia-miesniowa-duchenne-a-czym-jest-jak-ja-spowolnic-st9061488",
+      "pubDate": "Wed, 30 Dec 2026 10:51:00 GMT",
+      "description": "Ta postępująca i nieuleczalna choroba atakuje głównie chłopców. Leki mogą jedynie spowolnić jej przebieg. Dostępna w USA terapia genowa nie została dopuszczona w Europie. Dlaczego?",
+      "originalTitle": "Choroba Duchenne&apos;a. Czym jest i jak ją spowolnić?",
+      "originalDescription": "Ta postępująca i nieuleczalna choroba atakuje głównie chłopców. Leki mogą jedynie spowolnić jej przebieg. Dostępna w USA terapia genowa nie została dopuszczona w Europie. Dlaczego?"
+    },
+    {
+      "title": "Wyrósł nowy dominator. &quot;Nokaut&quot;",
+      "link": "https://eurosport.tvn24.pl/skoki-narciarskie/turniej-czterech-skoczni/2026-2027/marius-lindvik-nowy-dominator-w-skokach-narciarskich.-norweskie-media-po-wygranej-w-oberstdorfie-nokaut_sto23368427/story.shtml",
+      "pubDate": "Wed, 30 Dec 2026 10:46:13 GMT",
+      "description": "Norwegia w euforii po zwycięstwie Mariusa Lindvika w Oberstdorfie, pierwszym konkursie Turnieju Czterech Skoczni. &quot;Deklasuje resztę stawki&quot; - ocenił były świetny zawodnik, a obecnie komentator Anders Jacobsen.",
+      "originalTitle": "Wyrósł nowy dominator. &quot;Nokaut&quot;",
+      "originalDescription": "Norwegia w euforii po zwycięstwie Mariusa Lindvika w Oberstdorfie, pierwszym konkursie Turnieju Czterech Skoczni. &quot;Deklasuje resztę stawki&quot; - ocenił były świetny zawodnik, a obecnie komentator Anders Jacobsen."
+    },
+    {
+      "title": "Córka Clinta Eastwooda pokazała ostatnie zdjęcie ojca",
+      "link": "https://tvn24.pl/kultura-i-styl/corka-clinta-eastwooda-pokazala-jego-ostatnie-zdjecie-st9410461",
+      "pubDate": "Wed, 30 Dec 2026 10:35:45 GMT",
+      "description": "Aktor zmarł w ubiegłym tygodniu.",
+      "originalTitle": "Córka Clinta Eastwooda pokazała ostatnie zdjęcie ojca",
+      "originalDescription": "Aktor zmarł w ubiegłym tygodniu."
+    },
+    {
+      "title": "Dla nich sylwester to noc pełna strachu. &quot;Nie wiedzą, skąd nadchodzi zagrożenie&quot;",
+      "link": "https://tvn24.pl/tvnwarszawa/srodmiescie/sylwester-2026-w-warszawie-apel-o-swietowanie-bez-fajerwerkow-st9410417",
+      "pubDate": "Wed, 30 Dec 2026 10:24:54 GMT",
+      "description": "Łosie i sarny zrywają się do ucieczki, ptaki tracą orientację, a psy i koty szukają schronienia. Sylwestrowa zabawa ludzi dla zwierząt może oznaczać wielogodzinny stres i zagrożenie życia. Warszawskie instytucje i przyrodnicy apelują o rezygnację z fajerwerków.",
+      "originalTitle": "Dla nich sylwester to noc pełna strachu. &quot;Nie wiedzą, skąd nadchodzi zagrożenie&quot;",
+      "originalDescription": "Łosie i sarny zrywają się do ucieczki, ptaki tracą orientację, a psy i koty szukają schronienia. Sylwestrowa zabawa ludzi dla zwierząt może oznaczać wielogodzinny stres i zagrożenie życia. Warszawskie instytucje i przyrodnicy apelują o rezygnację z fajerwerków."
+    },
+    {
+      "title": "Gwiazdy błyszczały tej nocy. Niesamowity wyczyn 20-latka",
+      "link": "https://eurosport.tvn24.pl/koszykowka/nba/2026-2027/nba.-luka-donczic-wrocil-po-kontuzji-i-zdobyl-40-punktow.-cooper-flagg-z-triple-double-prowadzi-mavericks-wyniki-meczow_sto23368462/story.shtml",
+      "pubDate": "Wed, 30 Dec 2026 10:23:17 GMT",
+      "description": "Luka Donczić i Cooper Flagg z kolejnymi kapitalnymi występami w NBA. Słoweniec zdobył 40 punktów i miał dziesięć asyst, przyczyniając się do zwycięstwa Los Angeles Lakers nad Houston Rockets 131:113. Triple-double zanotował za to Flagg, który uzyskał 39 punktów, 11 zbiórek i dziesięć asyst. Dallas Mavericks z 20-latkiek w składzie pokonali Miami Heat 115:99.",
+      "originalTitle": "Gwiazdy błyszczały tej nocy. Niesamowity wyczyn 20-latka",
+      "originalDescription": "Luka Donczić i Cooper Flagg z kolejnymi kapitalnymi występami w NBA. Słoweniec zdobył 40 punktów i miał dziesięć asyst, przyczyniając się do zwycięstwa Los Angeles Lakers nad Houston Rockets 131:113. Triple-double zanotował za to Flagg, który uzyskał 39 punktów, 11 zbiórek i dziesięć asyst. Dallas Mavericks z 20-latkiek w składzie pokonali Miami Heat 115:99."
+    }
+  ]
 }
