@@ -1,6 +1,87 @@
 {
-  "lastUpdate": "2026-12-30T19:05:32.778Z",
-  "enhancedWithGroq": false,
-  "error": "HTTP 403",
-  "articles": []
+  "lastUpdate": "2026-12-31T00:34:56.424Z",
+  "enhancedWithGroq": true,
+  "groqApiKeyExists": true,
+  "articles": [
+    {
+      "title": "Noworoczny rozejm w Ukrainie. Zawieszenie broni potrwa dwie doby",
+      "link": "https://tvn24.pl/swiat/rozejm-na-calym-terytorium-ukrainy-i-morzu-czarnym-jest-komunikat-sztabu-st9411545",
+      "pubDate": "Wed, 30 Dec 2026 21:27:48 GMT",
+      "description": "Od środowego wieczoru do 1 stycznia na całym terytorium Ukrainy i na Morzu Czarnym obowiązuje zawieszenie broni - przekazał w środę Sztab Generalny w Kijowie. Kolejny rozejm zaplanowano na 5-7 stycznia w związku z prawosławnymi świętami obchodzonymi według starego kalendarza.",
+      "originalTitle": "Noworoczny rozejm w Ukrainie. Zawieszenie broni potrwa dwie doby",
+      "originalDescription": "Od środowego wieczoru do 1 stycznia na całym terytorium Ukrainy i na Morzu Czarnym obowiązuje zawieszenie broni - przekazał w środę Sztab Generalny w Kijowie. Kolejny rozejm zaplanowano na 5-7 stycznia w związku z prawosławnymi świętami obchodzonymi według starego kalendarza."
+    },
+    {
+      "title": "Arsenal ucieka w tabeli, United opanowują kryzys",
+      "link": "https://eurosport.tvn24.pl/pilka-nozna/premier-league/2026-2027/arsenal-pokonal-na-wyjezdzie-fulham-i-umocnil-sie-na-prowadzeniu-w-tabeli-premier-league-drugie-z-rzedu-zwyciestwo-manchesteru-united_sto23368597/story.shtml",
+      "pubDate": "Wed, 30 Dec 2026 21:26:03 GMT",
+      "description": "Zaczęło się od straty gola, ale reakcja była odpowiednia. Arsenal pokonał na wyjeździe Fulham 2:1 i umocnił się na prowadzeniu w tabeli Premier League. Drugie zwycięstwo z rzędu odnieśli gracze Manchesteru United, którzy powoli wychodzą z kryzysu. Czerwone Diabły ograły Sunderland 2:0.",
+      "originalTitle": "Arsenal ucieka w tabeli, United opanowują kryzys",
+      "originalDescription": "Zaczęło się od straty gola, ale reakcja była odpowiednia. Arsenal pokonał na wyjeździe Fulham 2:1 i umocnił się na prowadzeniu w tabeli Premier League. Drugie zwycięstwo z rzędu odnieśli gracze Manchesteru United, którzy powoli wychodzą z kryzysu. Czerwone Diabły ograły Sunderland 2:0."
+    },
+    {
+      "title": "Co z listem żelaznym dla Marcina Romanowskiego. Sędzia Maria Turek wyłączona",
+      "link": "https://tvn24.pl/polska/co-z-listem-zelaznym-dla-marcina-romanowskiego-sedzia-maria-turek-wylaczona-st9411518",
+      "pubDate": "Wed, 30 Dec 2026 21:21:31 GMT",
+      "description": "Sąd Apelacyjny w Warszawie wyłączył sędzię Marię Turek od rozpoznania zażalenia na decyzję w sprawie wydania listu żelaznego Marcinowi Romanowskiemu. O jej wyłączenie wnosiła obrona byłego wiceministra sprawiedliwości. W postanowieniu zwrócono między innymi uwagę, że sędzia &quot;bierze udział w procedurze nominacyjnej&quot;.",
+      "originalTitle": "Co z listem żelaznym dla Marcina Romanowskiego. Sędzia Maria Turek wyłączona",
+      "originalDescription": "Sąd Apelacyjny w Warszawie wyłączył sędzię Marię Turek od rozpoznania zażalenia na decyzję w sprawie wydania listu żelaznego Marcinowi Romanowskiemu. O jej wyłączenie wnosiła obrona byłego wiceministra sprawiedliwości. W postanowieniu zwrócono między innymi uwagę, że sędzia &quot;bierze udział w procedurze nominacyjnej&quot;."
+    },
+    {
+      "title": "Resovia &quot;nie dojechała&quot; do Zawiercia. Aluron zamknął stawkę półfinalistów",
+      "link": "https://eurosport.tvn24.pl/siatkowka/siatkowka-puchar-polski-20262027.-resovia-nie-dojechala-do-zawiercia.-aluron-zamknal-stawke-polfinalistow_sto23368604/story.shtml",
+      "pubDate": "Wed, 30 Dec 2026 21:04:44 GMT",
+      "description": "Bez niespodzianki w drugim środowym ćwierćfinale Pucharu Polski. W szlagierze, który był nim tylko z nazwy, siatkarze Aluronu CMS Warty Zawiercie zdeklasowali Asseco Resovię Rzeszów 3:0 (25:19, 25:17, 25:16). Tym samym znamy już wszystkich uczestników turnieju finałowego PP.",
+      "originalTitle": "Resovia &quot;nie dojechała&quot; do Zawiercia. Aluron zamknął stawkę półfinalistów",
+      "originalDescription": "Bez niespodzianki w drugim środowym ćwierćfinale Pucharu Polski. W szlagierze, który był nim tylko z nazwy, siatkarze Aluronu CMS Warty Zawiercie zdeklasowali Asseco Resovię Rzeszów 3:0 (25:19, 25:17, 25:16). Tym samym znamy już wszystkich uczestników turnieju finałowego PP."
+    },
+    {
+      "title": "Snapchat miał uzależniać dzieci. Ugoda za miliony",
+      "link": "https://tvn24.pl/biznes/tech/wlasciciel-snapchata-zawarl-ugode-zmieni-rowniez-zasady-korzystania-z-platformy-st9411500",
+      "pubDate": "Wed, 30 Dec 2026 20:53:13 GMT",
+      "description": "Firma Snap zawarła w środę ugodę o wartości do 500 milionów dolarów z częścią amerykańskich stanów. Właściciel Snapchata został pozwany za zaprojektowanie platformy społecznościowej w taki sposób, aby uzależniała dzieci. Ponadto firmie zarzucono wprowadzanie opinii publicznej w błąd co do bezpieczeństwa aplikacji.",
+      "originalTitle": "Snapchat miał uzależniać dzieci. Ugoda za miliony",
+      "originalDescription": "Firma Snap zawarła w środę ugodę o wartości do 500 milionów dolarów z częścią amerykańskich stanów. Właściciel Snapchata został pozwany za zaprojektowanie platformy społecznościowej w taki sposób, aby uzależniała dzieci. Ponadto firmie zarzucono wprowadzanie opinii publicznej w błąd co do bezpieczeństwa aplikacji."
+    },
+    {
+      "title": "&quot;Doicie jak krowy&quot;. Wyciekło nagranie szefa luksusowego koncernu",
+      "link": "https://tvn24.pl/biznes/ze-swiata/kontrowersyjne-slowa-prezesa-gucci-doicie-jak-krowy-az-do-wyczerpania-st9411421",
+      "pubDate": "Wed, 30 Dec 2026 20:40:41 GMT",
+      "description": "Prezes Keringa Luca de Meo przeprosił w środę za nazwanie najzamożniejszych klientów Gucci &quot;szaleńcami&quot;, których można &quot;doić jak krowy&quot; - podał Reuters. Koncern, do którego należy między innymi marka Gucci, próbuje w ten sposób zażegnać kontrowersje mogące zniweczyć starania de Meo o odbudowę przeżywającego trudności domu mody.",
+      "originalTitle": "&quot;Doicie jak krowy&quot;. Wyciekło nagranie szefa luksusowego koncernu",
+      "originalDescription": "Prezes Keringa Luca de Meo przeprosił w środę za nazwanie najzamożniejszych klientów Gucci &quot;szaleńcami&quot;, których można &quot;doić jak krowy&quot; - podał Reuters. Koncern, do którego należy między innymi marka Gucci, próbuje w ten sposób zażegnać kontrowersje mogące zniweczyć starania de Meo o odbudowę przeżywającego trudności domu mody."
+    },
+    {
+      "title": "Odpalili fajerwerki w pobliżu psa. Adam Bodnar: mroczne postacie polskiej polityki",
+      "link": "https://tvn24.pl/polska/grzegorz-braun-konrad-berkowicz-i-janusz-korwin-mikke-odpalili-fajerwerki-w-poblizu-psa-komentarz-adama-bodnara-st9411480",
+      "pubDate": "Wed, 30 Dec 2026 20:24:53 GMT",
+      "description": "To są jakieś strasznie mroczne postacie polskiej polityki - ocenił w &quot;Kropce nad i&quot; w TVN24 senator KO Adam Bodnar. Komentował tak nagranie, na którym Grzegorz Braun, Konrad Berkowicz i Janusz Kowin-Mikke odpalają fajerwerki blisko trzymanego na smyczy psa. Mówił również o sprawach dotyczących lidera Konfederacji Korony Polskiej.",
+      "originalTitle": "Odpalili fajerwerki w pobliżu psa. Adam Bodnar: mroczne postacie polskiej polityki",
+      "originalDescription": "To są jakieś strasznie mroczne postacie polskiej polityki - ocenił w &quot;Kropce nad i&quot; w TVN24 senator KO Adam Bodnar. Komentował tak nagranie, na którym Grzegorz Braun, Konrad Berkowicz i Janusz Kowin-Mikke odpalają fajerwerki blisko trzymanego na smyczy psa. Mówił również o sprawach dotyczących lidera Konfederacji Korony Polskiej."
+    },
+    {
+      "title": "Japończyk bohaterem karnych. Puchar jedzie do Torunia",
+      "link": "https://eurosport.tvn24.pl/hokej-na-lodzie/kh-energa-torun-pokonala-po-rzutach-karnych-gks-tychy-i-zdobyla-puchar-polski-2026-w-hokeju-na-lodzie_sto23368535/story.shtml",
+      "pubDate": "Wed, 30 Dec 2026 20:14:21 GMT",
+      "description": "Co to był za finał, co to były za emocji. KH Energa Toruń pokonała po rzutach karnych GKS Tychy i sięgnęła w Krynicy-Zdrój po Puchar Polski. Po podstawowym czasie gry i dogrywce był remis 1:1. Bohaterem Torunian okazał się Japończyk Chikara Hanzawa.",
+      "originalTitle": "Japończyk bohaterem karnych. Puchar jedzie do Torunia",
+      "originalDescription": "Co to był za finał, co to były za emocji. KH Energa Toruń pokonała po rzutach karnych GKS Tychy i sięgnęła w Krynicy-Zdrój po Puchar Polski. Po podstawowym czasie gry i dogrywce był remis 1:1. Bohaterem Torunian okazał się Japończyk Chikara Hanzawa."
+    },
+    {
+      "title": "Rok temu zniknął z radarów. &quot;Na razie będę jednym z kibiców&quot;",
+      "link": "https://eurosport.tvn24.pl/skoki-narciarskie/turniej-czterech-skoczni/2026-2027/lovro-kos-rok-temu-zniknal-z-radarow.-na-razie-bede-jednym-z-kibicow_sto23368557/story.shtml",
+      "pubDate": "Wed, 30 Dec 2026 19:51:02 GMT",
+      "description": "Kto jeszcze pamięta Lovro Kosa? 27-letni skoczek, wicemistrz olimpijski i dwukrotny mistrz świata, który ostatnie punkty w Pucharze Świata zdobył na koniec sezonu 2024/25, odnalazł się - w komunikacie Słoweńskiego Związku Narciarskiego. Okazuje się, że Kos ma problemy ze zdrowiem i prędko go na skoczniach nie zobaczymy.",
+      "originalTitle": "Rok temu zniknął z radarów. &quot;Na razie będę jednym z kibiców&quot;",
+      "originalDescription": "Kto jeszcze pamięta Lovro Kosa? 27-letni skoczek, wicemistrz olimpijski i dwukrotny mistrz świata, który ostatnie punkty w Pucharze Świata zdobył na koniec sezonu 2024/25, odnalazł się - w komunikacie Słoweńskiego Związku Narciarskiego. Okazuje się, że Kos ma problemy ze zdrowiem i prędko go na skoczniach nie zobaczymy."
+    },
+    {
+      "title": "Fajerwerki przy psie Korwin-Mikkego. Radna zawiadomi prokuraturę",
+      "link": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-radna-zlozy-zawiadomienie-do-prokuratury-w-sprawie-wspolnego-nagrania-grzegorza-brauna-konrada-berkowicza-i-janusza-korwin-mikkego-na-ktorym-odpalaja-fajerwerki-przy-psie-st9411490",
+      "pubDate": "Wed, 30 Dec 2026 19:47:51 GMT",
+      "description": "Warszawska radna złoży zawiadomienie do prokuratury w sprawie wspólnego nagrania Grzegorza Brauna, Konrada Berkowicza i Janusza Korwin-Mikkego. Chodzi o użycie fajerwerków przy psie.",
+      "originalTitle": "Fajerwerki przy psie Korwin-Mikkego. Radna zawiadomi prokuraturę",
+      "originalDescription": "Warszawska radna złoży zawiadomienie do prokuratury w sprawie wspólnego nagrania Grzegorza Brauna, Konrada Berkowicza i Janusza Korwin-Mikkego. Chodzi o użycie fajerwerków przy psie."
+    }
+  ]
 }
