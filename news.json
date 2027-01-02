@@ -1,6 +1,87 @@
 {
-  "lastUpdate": "2027-01-02T05:41:58.030Z",
-  "enhancedWithGroq": false,
-  "error": "HTTP 403",
-  "articles": []
+  "lastUpdate": "2027-01-02T13:06:49.820Z",
+  "enhancedWithGroq": true,
+  "groqApiKeyExists": true,
+  "articles": [
+    {
+      "title": "Wyciekły dane prawie całej populacji kraju",
+      "link": "https://tvn24.pl/biznes/ze-swiata/wyciekly-dane-prawie-calej-populacji-kraju-st9414255",
+      "pubDate": "Sat, 02 Jan 2027 13:00:10 GMT",
+      "description": "Hakerzy przeprowadzili na Litwie atak na Elektroniczną Bramę Rządową. W wyniku incydentu skradziono dane 2,7 miliona osób - podano po posiedzeniu rządowej Komisji Bezpieczeństwa Narodowego.",
+      "originalTitle": "Wyciekły dane prawie całej populacji kraju",
+      "originalDescription": "Hakerzy przeprowadzili na Litwie atak na Elektroniczną Bramę Rządową. W wyniku incydentu skradziono dane 2,7 miliona osób - podano po posiedzeniu rządowej Komisji Bezpieczeństwa Narodowego."
+    },
+    {
+      "title": "Czesi wyrwali zwycięstwo. Zmarnowana szansa Polaków",
+      "link": "https://eurosport.tvn24.pl/biathlon/pokljuka/2027/czescy-biathlonisci-wygrali-rywalizacje-meskich-sztafet-w-pucharze-swiata-w-pokljuce.-polska-15_sto23369016/story.shtml",
+      "pubDate": "Sat, 02 Jan 2027 12:52:13 GMT",
+      "description": "Reprezentacja Czech triumfowała w pierwszych w tym roku zawodach Pucharu Świata w biathlonie. Nasi południowi sąsiedzi wygrali rywalizację sztafet 4x7,5 km w słoweńskiej Pokljuce. Na podium znalazły się także Francja oraz Norwegia. Na 15. miejscu uplasowała się Polska w składzie: Konrad Badacz, Jan Guńka, Grzegorz Galica i Fabian Suchodolski.",
+      "originalTitle": "Czesi wyrwali zwycięstwo. Zmarnowana szansa Polaków",
+      "originalDescription": "Reprezentacja Czech triumfowała w pierwszych w tym roku zawodach Pucharu Świata w biathlonie. Nasi południowi sąsiedzi wygrali rywalizację sztafet 4x7,5 km w słoweńskiej Pokljuce. Na podium znalazły się także Francja oraz Norwegia. Na 15. miejscu uplasowała się Polska w składzie: Konrad Badacz, Jan Guńka, Grzegorz Galica i Fabian Suchodolski."
+    },
+    {
+      "title": "Alert RCB dla Podkarpacia. Intensywne opady śniegu",
+      "link": "https://tvn24.pl/tvnmeteo/polska/alert-rcb-dla-podkarpacia-nadciagaja-sniezyce-st9414410",
+      "pubDate": "Sat, 02 Jan 2027 12:42:58 GMT",
+      "description": "Alert RCB. Do części Polski zmierzają śnieżyce. Rządowe Centrum Bezpieczeństwa wysłało SMS-y z ostrzeżeniem do odbiorców sieci komórkowych na terenie kilku powiatów na Podkarpaciu.",
+      "originalTitle": "Alert RCB dla Podkarpacia. Intensywne opady śniegu",
+      "originalDescription": "Alert RCB. Do części Polski zmierzają śnieżyce. Rządowe Centrum Bezpieczeństwa wysłało SMS-y z ostrzeżeniem do odbiorców sieci komórkowych na terenie kilku powiatów na Podkarpaciu."
+    },
+    {
+      "title": "Legendarny szkoleniowiec wraca do Premier League",
+      "link": "https://eurosport.tvn24.pl/pilka-nozna/premier-league/2026-2027/rafael-benitez-zostal-trenerem-ipswich-town.-z-beniaminkiem-premier-league-podpisal-25-letni-kontrakt_sto23369011/story.shtml",
+      "pubDate": "Sat, 02 Jan 2027 12:26:29 GMT",
+      "description": "Rafael Benitez nowym trenerem Ipswich Town - przekazał beniaminek Premier League. Doświadczony, 66-letni hiszpański szkoleniowiec, który w przeszłości prowadził m.in. Liverpool, Newcastle United i Everton, podpisał kontrakt obowiązujący do końca sezonu 2028/29.",
+      "originalTitle": "Legendarny szkoleniowiec wraca do Premier League",
+      "originalDescription": "Rafael Benitez nowym trenerem Ipswich Town - przekazał beniaminek Premier League. Doświadczony, 66-letni hiszpański szkoleniowiec, który w przeszłości prowadził m.in. Liverpool, Newcastle United i Everton, podpisał kontrakt obowiązujący do końca sezonu 2028/29."
+    },
+    {
+      "title": "Śmiertelny wypadek. Bus potrącił mężczyznę siedzącego na jezdni",
+      "link": "https://tvn24.pl/tvnwarszawa/okolice/ozarow-mazowiecki-bus-potracil-mezczyzne-siedzacego-na-jezdni-pieszy-nie-zyje-st9414349",
+      "pubDate": "Sat, 02 Jan 2027 12:07:17 GMT",
+      "description": "Nad ranem doszło do potrącenia pieszego na drodze krajowej numer 92 w Ożarowie Mazowieckim. Według policji, auto dostawcze najechało na mężczyznę siedzącego na jezdni. Jego życia nie udało się uratować.",
+      "originalTitle": "Śmiertelny wypadek. Bus potrącił mężczyznę siedzącego na jezdni",
+      "originalDescription": "Nad ranem doszło do potrącenia pieszego na drodze krajowej numer 92 w Ożarowie Mazowieckim. Według policji, auto dostawcze najechało na mężczyznę siedzącego na jezdni. Jego życia nie udało się uratować."
+    },
+    {
+      "title": "Indie. Kolejne ofiary i ocalali po zejściu potężnej lawiny",
+      "link": "https://tvn24.pl/tvnmeteo/swiat/lawina-przysypala-wies-w-indyjskim-kaszmirze-znaleziono-zywego-chlopca-st9413182",
+      "pubDate": "Sat, 02 Jan 2027 12:02:00 GMT",
+      "description": "Już co najmniej 74 osoby zginęły po zejściu lawiny w indyjskiej części Kaszmiru. Na miejscu od kilku dni trwa akcja poszukiwawczo-ratunkowa. Służbom udaje się odnaleźć tych, którzy przeżyli.",
+      "originalTitle": "Indie. Kolejne ofiary i ocalali po zejściu potężnej lawiny",
+      "originalDescription": "Już co najmniej 74 osoby zginęły po zejściu lawiny w indyjskiej części Kaszmiru. Na miejscu od kilku dni trwa akcja poszukiwawczo-ratunkowa. Służbom udaje się odnaleźć tych, którzy przeżyli."
+    },
+    {
+      "title": "Pekin reaguje na ruch Trumpa. &quot;Podejmie środki&quot;",
+      "link": "https://tvn24.pl/biznes/ze-swiata/pekin-reaguje-na-ruch-trumpa-podejmie-srodki-st9414066",
+      "pubDate": "Sat, 02 Jan 2027 12:01:55 GMT",
+      "description": "Chińskie ministerstwo handlu zapowiedziało działania odwetowe wobec USA. Pekin zareagował na podpisanie przez prezydenta Donalda Trumpa ustawy zakazującej wprowadzania chińskich aut na amerykański rynek co najmniej do 2042 roku.",
+      "originalTitle": "Pekin reaguje na ruch Trumpa. &quot;Podejmie środki&quot;",
+      "originalDescription": "Chińskie ministerstwo handlu zapowiedziało działania odwetowe wobec USA. Pekin zareagował na podpisanie przez prezydenta Donalda Trumpa ustawy zakazującej wprowadzania chińskich aut na amerykański rynek co najmniej do 2042 roku."
+    },
+    {
+      "title": "Kradzione auta za setki tysięcy złotych. Policja rozbiła dwie dziuple samochodowe",
+      "link": "https://tvn24.pl/tvnwarszawa/okolice/minsk-mazowiecki-kradzione-auta-za-setki-tysiecy-zlotych-policja-rozbila-dwie-dziuple-samochodowe-st9414011",
+      "pubDate": "Sat, 02 Jan 2027 11:52:42 GMT",
+      "description": "Kryminalni z Mińska Mazowieckiego rozbili dwie dziuple samochodowe na terenie gminy Kotuń. Odnaleźli tam kradzione auta i części pojazdów warte ponad 340 tysięcy złotych. Zatrzymano czterech mężczyzn, wszyscy trafili do aresztu.",
+      "originalTitle": "Kradzione auta za setki tysięcy złotych. Policja rozbiła dwie dziuple samochodowe",
+      "originalDescription": "Kryminalni z Mińska Mazowieckiego rozbili dwie dziuple samochodowe na terenie gminy Kotuń. Odnaleźli tam kradzione auta i części pojazdów warte ponad 340 tysięcy złotych. Zatrzymano czterech mężczyzn, wszyscy trafili do aresztu."
+    },
+    {
+      "title": "Norwegowie uderzyli w organizatorów. &quot;To frustrujące&quot;",
+      "link": "https://eurosport.tvn24.pl/skoki-narciarskie/turniej-czterech-skoczni/2026-2027/skoki-narciarskie-garmisch-partenkirchen-2027.-norwegowie-skrytykowali-organizatorow-po-konkursie-turnieju-czterech-skoczni_sto23368958/story.shtml",
+      "pubDate": "Sat, 02 Jan 2027 11:51:57 GMT",
+      "description": "Za nami drugi konkurs 75. Turnieju Czterech Skoczni. O noworocznej rywalizacji w Garmisch-Partenkirchen mówiło się do tej pory głównie w kontekście trudnych warunków atmosferycznych. Po zawodach na jaw wyszedł z kolei problem z brakiem miejsca dla sportowców w szatniach, co bardzo nie spodobało się Norwegom.",
+      "originalTitle": "Norwegowie uderzyli w organizatorów. &quot;To frustrujące&quot;",
+      "originalDescription": "Za nami drugi konkurs 75. Turnieju Czterech Skoczni. O noworocznej rywalizacji w Garmisch-Partenkirchen mówiło się do tej pory głównie w kontekście trudnych warunków atmosferycznych. Po zawodach na jaw wyszedł z kolei problem z brakiem miejsca dla sportowców w szatniach, co bardzo nie spodobało się Norwegom."
+    },
+    {
+      "title": "Rozmawiał z Trumpem tuż przed atakiem. &quot;Nalegał, aby rozważono wszelkie alternatywy&quot;",
+      "link": "https://tvn24.pl/swiat/atak-usa-na-iran-reakcje-swiatowych-przywodcow-st9414207",
+      "pubDate": "Sat, 02 Jan 2027 11:44:14 GMT",
+      "description": "&quot;Dramatyczna eskalacja sytuacji na Bliskim Wschodzie zagraża pokojowi i stabilności &quot; - napisała szefowa KE Ursula von der Leyen. Brytyjski premier rozmawiał w piątek z Trumpem. Na amerykańsko-izraelskie ataki na Iran zareagowali też inni przywódcy.",
+      "originalTitle": "Rozmawiał z Trumpem tuż przed atakiem. &quot;Nalegał, aby rozważono wszelkie alternatywy&quot;",
+      "originalDescription": "&quot;Dramatyczna eskalacja sytuacji na Bliskim Wschodzie zagraża pokojowi i stabilności &quot; - napisała szefowa KE Ursula von der Leyen. Brytyjski premier rozmawiał w piątek z Trumpem. Na amerykańsko-izraelskie ataki na Iran zareagowali też inni przywódcy."
+    }
+  ]
 }
